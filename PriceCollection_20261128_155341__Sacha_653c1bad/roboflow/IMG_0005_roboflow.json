@@ -1,0 +1,108 @@
+{
+  "predictions": [
+    {
+      "x": 650.21484375,
+      "y": 862.734375,
+      "width": 261.298828125,
+      "height": 369.140625,
+      "confidence": 0.9548162817955017,
+      "class": "pin"
+    },
+    {
+      "x": 394.45314025878906,
+      "y": 850.60546875,
+      "width": 220.29788208007812,
+      "height": 369.140625,
+      "confidence": 0.954562783241272,
+      "class": "pin"
+    },
+    {
+      "x": 604.3359375,
+      "y": 252.861328125,
+      "width": 183.9111328125,
+      "height": 245.8740234375,
+      "confidence": 0.953880250453949,
+      "class": "pin"
+    },
+    {
+      "x": 377.314453125,
+      "y": 524.443359375,
+      "width": 246.005859375,
+      "height": 301.11328125,
+      "confidence": 0.9518632292747498,
+      "class": "pin"
+    },
+    {
+      "x": 211.9921875,
+      "y": 260.9033203125,
+      "width": 230.0537109375,
+      "height": 287.666015625,
+      "confidence": 0.9480584859848022,
+      "class": "pin"
+    },
+    {
+      "x": 426.62109375,
+      "y": 255.76171875,
+      "width": 201.97265625,
+      "height": 250.8837890625,
+      "confidence": 0.9473810195922852,
+      "class": "pin"
+    },
+    {
+      "x": 613.3007659912109,
+      "y": 527.87109375,
+      "width": 235.72268676757812,
+      "height": 322.998046875,
+      "confidence": 0.9465966820716858,
+      "class": "pin"
+    },
+    {
+      "x": 187.20703125,
+      "y": 533.935546875,
+      "width": 184.7021484375,
+      "height": 292.1484375,
+      "confidence": 0.9362850189208984,
+      "class": "pin"
+    },
+    {
+      "x": 167.6953125,
+      "y": 868.53515625,
+      "width": 245.478515625,
+      "height": 359.6484375,
+      "confidence": 0.929951012134552,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 810,
+    "height": 1080
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 9,
+        "deduped_prediction_count": 9,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 9,
+        "deduped_prediction_count": 9,
+        "removed_count": 0
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 9,
+      "deduped_prediction_count": 9,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 0,
+      "removed_count_total": 0
+    }
+  }
+}
