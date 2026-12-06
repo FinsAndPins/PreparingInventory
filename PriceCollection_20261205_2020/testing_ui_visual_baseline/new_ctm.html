@@ -405,4 +405,285 @@ async function _fbReadAllPins() {
 })();
 </script>
 
+
+<script>
+(function(){
+  if (window.__fpShopifyPackBound) return;
+  window.__fpShopifyPackBound = true;
+  const SHOW = "PyroGuy20261205";
+  const DB = (typeof _DB_BASE === 'string' && _DB_BASE)
+    ? _DB_BASE
+    : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
+  const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/shopifyPackRequest.json';
+
+  function toast(msg, color) {
+    if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
+    alert(msg);
+  }
+
+  async function refreshLabel(btn) {
+    try {
+      const r = await fetch(URL + '?_=' + Date.now());
+      const v = r.ok ? await r.json() : null;
+      if (!v) return;
+      if (v.status === 'running') btn.textContent = 'Shopify pack running…';
+      else if (v.status === 'done') btn.textContent = 'Shopify pack done';
+      else if (v.status === 'error') btn.textContent = 'Shopify pack failed';
+      else if (v.status === 'requested') btn.textContent = 'Shopify pack queued…';
+    } catch (e) {}
+  }
+
+  async function requestPack() {
+    const ok = window.confirm(
+      'Build Shopify CSV + Whatnot metafields now?\n\n' +
+      'Only after Match, ClickToPrice, and any manual prices are done.\n' +
+      'Board Box Editor should already be finished (stems frozen).\n\n' +
+      'The Mac will run characters/SEO gates and text Steve when files are ready.'
+    );
+    if (!ok) return;
+    const body = JSON.stringify({
+      status: 'requested',
+      requestedAt: new Date().toISOString(),
+      show_id: SHOW,
+      source: 'ctm_button',
+    });
+    try {
+      const r = await fetch(URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+      });
+      if (!r.ok) { toast('Shopify pack request failed (' + r.status + ')', '#8b0000'); return; }
+      toast('Shopify pack requested. Mac is on it.', '#1a5e1a');
+      document.querySelectorAll('[data-fp-shopify-pack-btn]').forEach(function(b){
+        b.textContent = 'Shopify pack queued…';
+      });
+    } catch (e) {
+      toast('Shopify pack request failed (network)', '#8b0000');
+    }
+  }
+
+  function makeBtn() {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-fp-shopify-pack-btn', '1');
+    b.textContent = 'Shopify pack';
+    b.style.cssText = 'background:#0b5;color:#053;border:none;border-radius:8px;'
+      + 'font-size:13px;font-weight:700;padding:8px 10px;cursor:pointer;flex-shrink:0;'
+      + 'margin-left:8px';
+    b.addEventListener('click', requestPack);
+    refreshLabel(b);
+    return b;
+  }
+
+  function place() {
+    if (document.querySelector('[data-fp-shopify-pack-btn]')) return;
+    const hosts = [
+      document.querySelector('.topbar'),
+      document.querySelector('header'),
+      document.body
+    ].filter(Boolean);
+    const host = hosts[0];
+    if (!host) return;
+    host.appendChild(makeBtn());
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', place);
+  } else {
+    place();
+  }
+  setInterval(function(){
+    document.querySelectorAll('[data-fp-shopify-pack-btn]').forEach(refreshLabel);
+  }, 15000);
+})();
+</script>
+
+
+<script>
+(function(){
+  if (window.__fpFrontDoorBound) return;
+  window.__fpFrontDoorBound = true;
+  const SHOW = "PyroGuy20261205";
+  const DB = (typeof _DB_BASE === 'string' && _DB_BASE)
+    ? _DB_BASE
+    : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
+  const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/frontDoorDeployRequest.json';
+
+  function toast(msg, color) {
+    if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
+    alert(msg);
+  }
+
+  async function refreshLabel(btn) {
+    try {
+      const r = await fetch(URL + '?_=' + Date.now());
+      const v = r.ok ? await r.json() : null;
+      if (!v) return;
+      if (v.status === 'running') btn.textContent = 'Front door deploying…';
+      else if (v.status === 'done') btn.textContent = 'Front door live';
+      else if (v.status === 'error') btn.textContent = 'Front door failed';
+      else if (v.status === 'requested') btn.textContent = 'Front door queued…';
+    } catch (e) {}
+  }
+
+  async function requestDeploy() {
+    const ok = window.confirm(
+      'Deploy CTR front door now?\n\n' +
+      'Only AFTER you imported the Shopify product CSV + Whatnot metafield CSV\n' +
+      'and published products to Headless / Online Store.\n\n' +
+      'The Mac will build boards from the pricing Overlay stems, fill Shopify GIDs,\n' +
+      'and run a FULL wrangler deploy (refuses partial public/).'
+    );
+    if (!ok) return;
+    const body = JSON.stringify({
+      status: 'requested',
+      requestedAt: new Date().toISOString(),
+      show_id: SHOW,
+      source: 'ctm_button',
+    });
+    try {
+      const r = await fetch(URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+      });
+      if (!r.ok) { toast('Front door request failed (' + r.status + ')', '#8b0000'); return; }
+      toast('Front door deploy requested. Mac is on it.', '#1a5e1a');
+      document.querySelectorAll('[data-fp-front-door-btn]').forEach(function(b){
+        b.textContent = 'Front door queued…';
+      });
+    } catch (e) {
+      toast('Front door request failed (network)', '#8b0000');
+    }
+  }
+
+  function makeBtn() {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-fp-front-door-btn', '1');
+    b.textContent = 'Deploy CTR front door';
+    b.style.cssText = 'background:#1a4d8c;color:#e8f1ff;border:none;border-radius:8px;'
+      + 'font-size:13px;font-weight:700;padding:8px 10px;cursor:pointer;flex-shrink:0;'
+      + 'margin-left:8px';
+    b.addEventListener('click', requestDeploy);
+    refreshLabel(b);
+    return b;
+  }
+
+  function place() {
+    if (document.querySelector('[data-fp-front-door-btn]')) return;
+    const hosts = [
+      document.querySelector('.topbar'),
+      document.querySelector('header'),
+      document.body
+    ].filter(Boolean);
+    hosts[0].appendChild(makeBtn());
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', place);
+  } else {
+    place();
+  }
+  setInterval(function(){
+    document.querySelectorAll('[data-fp-front-door-btn]').forEach(refreshLabel);
+  }, 15000);
+})();
+</script>
+
+
+<script>
+(function(){
+  if (window.__fpScriptABound) return;
+  window.__fpScriptABound = true;
+  const SHOW = '20261205';
+  const DB = (typeof _DB_BASE === 'string' && _DB_BASE)
+    ? _DB_BASE
+    : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
+  const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/whatnotScriptARequest.json';
+
+  function toast(msg, color) {
+    if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
+    alert(msg);
+  }
+
+  async function refreshLabel(btn) {
+    try {
+      const r = await fetch(URL + '?_=' + Date.now());
+      const v = r.ok ? await r.json() : null;
+      if (!v) return;
+      if (v.status === 'running') btn.textContent = 'Script A running…';
+      else if (v.status === 'done') btn.textContent = 'Script A done';
+      else if (v.status === 'error') btn.textContent = 'Script A failed';
+      else if (v.status === 'requested') btn.textContent = 'Script A queued…';
+    } catch (e) {}
+  }
+
+  async function requestScriptA() {
+    const ok = window.confirm(
+      'Build the Whatnot CSV (Script A) now?\n\n' +
+      'Only after Match, ClickToPrice, and any manual prices are done.\n' +
+      'Leftover pins keep their characters and are not detected again.\n\n' +
+      'The Mac watcher will run characters and text you when the CSV is ready.'
+    );
+    if (!ok) return;
+    const body = JSON.stringify({
+      status: 'requested',
+      requestedAt: new Date().toISOString(),
+      show_id: SHOW,
+      source: 'ctm_button',
+    });
+    try {
+      const r = await fetch(URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+      });
+      if (!r.ok) { toast('Script A request failed (' + r.status + ')', '#8b0000'); return; }
+      toast('Script A requested — Mac is running it', '#1a5e1a');
+      document.querySelectorAll('[data-fp-script-a-btn]').forEach(function(b){
+        b.textContent = 'Script A queued…';
+      });
+    } catch (e) {
+      toast('Script A request failed — network', '#8b0000');
+    }
+  }
+
+  function makeBtn() {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-fp-script-a-btn', '1');
+    b.textContent = 'Whatnot Script A';
+    b.style.cssText = 'background:#5a2a6a;color:#f3d4ff;border:none;border-radius:8px;'
+      + 'font-size:13px;font-weight:700;padding:8px 10px;cursor:pointer;flex-shrink:0';
+    b.addEventListener('click', requestScriptA);
+    refreshLabel(b);
+    setInterval(function(){ refreshLabel(b); }, 15000);
+    return b;
+  }
+
+  const hdr = document.querySelector('.hdr-row');
+  if (hdr) {
+    const ham = document.getElementById('ham-btn');
+    hdr.insertBefore(makeBtn(), ham || null);
+  }
+  const nav = document.getElementById('nav-menu');
+  if (nav) {
+    const a = document.createElement('a');
+    a.href = '#';
+    a.setAttribute('data-fp-script-a-btn', '1');
+    a.textContent = 'Whatnot Script A';
+    a.addEventListener('click', function(e){ e.preventDefault(); requestScriptA(); });
+    nav.appendChild(a);
+  }
+  const done = document.getElementById('done-banner');
+  if (done) {
+    const b = makeBtn();
+    b.style.marginTop = '12px';
+    done.appendChild(b);
+  }
+})();
+</script>
+
 </body></html>
