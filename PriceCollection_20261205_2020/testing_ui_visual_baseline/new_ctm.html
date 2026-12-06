@@ -417,6 +417,7 @@ async function _fbReadAllPins() {
     ? _DB_BASE
     : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
   const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/shopifyPackRequest.json';
+  const PAGE = (location.pathname.split('/').pop() || 'harness');
 
   function toast(msg, color) {
     if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
@@ -448,7 +449,7 @@ async function _fbReadAllPins() {
       status: 'requested',
       requestedAt: new Date().toISOString(),
       show_id: SHOW,
-      source: 'ctm_button',
+      source: PAGE,
     });
     try {
       const r = await fetch(URL, {
@@ -480,25 +481,48 @@ async function _fbReadAllPins() {
     return b;
   }
 
-  function place() {
-    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return;
+  function makeNavLink(label) {
+    const a = document.createElement('a');
+    a.href = '#';
+    a.setAttribute('data-fp-shopify-pack-btn', '1');
+    a.setAttribute('data-fp-label', label);
+    a.textContent = label;
+    a.addEventListener('click', function(e){ e.preventDefault(); requestPack(); });
+    refreshLabel(a);
+    return a;
+  }
+
+  function placeHdrRow() {
+    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return true;
     const hdr = document.querySelector('.hdr-row');
     const ham = document.getElementById('ham-btn');
-    if (hdr && ham) {
+    if (!hdr) return false;
+    if (ham) {
       ham.style.flexShrink = '0';
       hdr.insertBefore(makeBtn('Shopify pack'), ham);
-    } else if (hdr) {
+    } else {
       hdr.appendChild(makeBtn('Shopify pack'));
     }
+    return true;
+  }
+
+  function placeOverlayTop() {
+    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return true;
+    const top = document.querySelector('.top');
+    if (!top) return false;
+    top.appendChild(makeBtn('Shopify pack'));
+    return true;
+  }
+
+  function placeNavMenu() {
     const nav = document.getElementById('nav-menu');
-    if (nav && !nav.querySelector('[data-fp-shopify-pack-btn]')) {
-      const a = document.createElement('a');
-      a.href = '#';
-      a.setAttribute('data-fp-shopify-pack-btn', '1');
-      a.textContent = 'Shopify pack';
-      a.addEventListener('click', function(e){ e.preventDefault(); requestPack(); });
-      nav.appendChild(a);
-    }
+    if (!nav || nav.querySelector('[data-fp-shopify-pack-btn]')) return;
+    nav.appendChild(makeNavLink('Shopify pack'));
+  }
+
+  function place() {
+    placeHdrRow() || placeOverlayTop();
+    placeNavMenu();
   }
 
   if (document.readyState === 'loading') {
@@ -522,6 +546,7 @@ async function _fbReadAllPins() {
     ? _DB_BASE
     : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
   const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/frontDoorDeployRequest.json';
+  const PAGE = (location.pathname.split('/').pop() || 'harness');
 
   function toast(msg, color) {
     if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
@@ -554,7 +579,7 @@ async function _fbReadAllPins() {
       status: 'requested',
       requestedAt: new Date().toISOString(),
       show_id: SHOW,
-      source: 'ctm_button',
+      source: PAGE,
     });
     try {
       const r = await fetch(URL, {
@@ -572,18 +597,43 @@ async function _fbReadAllPins() {
     }
   }
 
-  function place() {
-    if (document.querySelector('[data-fp-front-door-btn]')) return;
-    const nav = document.getElementById('nav-menu');
-    if (!nav) return;
+  function makeNavLink(label) {
     const a = document.createElement('a');
     a.href = '#';
     a.setAttribute('data-fp-front-door-btn', '1');
-    a.setAttribute('data-fp-label', 'Deploy CTR front door');
-    a.textContent = 'Deploy CTR front door';
+    a.setAttribute('data-fp-label', label);
+    a.textContent = label;
     a.addEventListener('click', function(e){ e.preventDefault(); requestDeploy(); });
-    nav.appendChild(a);
     refreshLabel(a);
+    return a;
+  }
+
+  function makeTopBtn(label) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn';
+    b.setAttribute('data-fp-front-door-btn', '1');
+    b.setAttribute('data-fp-label', label);
+    b.textContent = label;
+    b.style.cssText = 'background:#333;color:#ddd;border:1px solid #555;border-radius:8px;'
+      + 'font-size:12px;font-weight:600;padding:6px 8px;cursor:pointer;white-space:nowrap';
+    b.addEventListener('click', requestDeploy);
+    refreshLabel(b);
+    return b;
+  }
+
+  function place() {
+    if (document.querySelector('[data-fp-front-door-btn]')) return;
+    const nav = document.getElementById('nav-menu');
+    if (nav) {
+      nav.appendChild(makeNavLink('Deploy CTR front door'));
+      return;
+    }
+    // Overlay has .top, not a hamburger menu.
+    const top = document.querySelector('.top');
+    if (top) {
+      top.appendChild(makeTopBtn('Deploy CTR front door'));
+    }
   }
 
   if (document.readyState === 'loading') {
