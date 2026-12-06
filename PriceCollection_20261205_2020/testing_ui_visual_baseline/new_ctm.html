@@ -428,10 +428,11 @@ async function _fbReadAllPins() {
       const r = await fetch(URL + '?_=' + Date.now());
       const v = r.ok ? await r.json() : null;
       if (!v) return;
-      if (v.status === 'running') btn.textContent = 'Shopify pack running…';
-      else if (v.status === 'done') btn.textContent = 'Shopify pack done';
-      else if (v.status === 'error') btn.textContent = 'Shopify pack failed';
-      else if (v.status === 'requested') btn.textContent = 'Shopify pack queued…';
+      if (v.status === 'running') btn.textContent = 'Pack…';
+      else if (v.status === 'done') btn.textContent = 'Pack done';
+      else if (v.status === 'error') btn.textContent = 'Pack failed';
+      else if (v.status === 'requested') btn.textContent = 'Pack queued';
+      else btn.textContent = btn.getAttribute('data-fp-label') || 'Shopify pack';
     } catch (e) {}
   }
 
@@ -458,34 +459,36 @@ async function _fbReadAllPins() {
       if (!r.ok) { toast('Shopify pack request failed (' + r.status + ')', '#8b0000'); return; }
       toast('Shopify pack requested. Mac is on it.', '#1a5e1a');
       document.querySelectorAll('[data-fp-shopify-pack-btn]').forEach(function(b){
-        b.textContent = 'Shopify pack queued…';
+        b.textContent = 'Pack queued';
       });
     } catch (e) {
       toast('Shopify pack request failed (network)', '#8b0000');
     }
   }
 
-  function makeBtn() {
+  function makeBtn(label) {
     const b = document.createElement('button');
     b.type = 'button';
     b.setAttribute('data-fp-shopify-pack-btn', '1');
-    b.textContent = 'Shopify pack';
+    b.setAttribute('data-fp-label', label);
+    b.textContent = label;
     b.style.cssText = 'background:#0b5;color:#053;border:none;border-radius:8px;'
-      + 'font-size:13px;font-weight:700;padding:8px 10px;cursor:pointer;flex-shrink:0';
+      + 'font-size:12px;font-weight:700;padding:6px 8px;cursor:pointer;'
+      + 'flex:0 0 auto;white-space:nowrap;max-width:42vw;overflow:hidden;text-overflow:ellipsis';
     b.addEventListener('click', requestPack);
     refreshLabel(b);
     return b;
   }
 
   function place() {
-    if (document.querySelector('[data-fp-shopify-pack-btn]')) return;
+    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return;
     const hdr = document.querySelector('.hdr-row');
-    if (hdr) {
-      const ham = document.getElementById('ham-btn');
-      hdr.insertBefore(makeBtn(), ham || null);
-    } else {
-      const host = document.querySelector('.topbar') || document.querySelector('header');
-      if (host) host.appendChild(makeBtn());
+    const ham = document.getElementById('ham-btn');
+    if (hdr && ham) {
+      ham.style.flexShrink = '0';
+      hdr.insertBefore(makeBtn('Shopify pack'), ham);
+    } else if (hdr) {
+      hdr.appendChild(makeBtn('Shopify pack'));
     }
     const nav = document.getElementById('nav-menu');
     if (nav && !nav.querySelector('[data-fp-shopify-pack-btn]')) {
@@ -534,6 +537,7 @@ async function _fbReadAllPins() {
       else if (v.status === 'done') btn.textContent = 'Front door live';
       else if (v.status === 'error') btn.textContent = 'Front door failed';
       else if (v.status === 'requested') btn.textContent = 'Front door queued…';
+      else btn.textContent = btn.getAttribute('data-fp-label') || 'Deploy CTR front door';
     } catch (e) {}
   }
 
@@ -568,37 +572,18 @@ async function _fbReadAllPins() {
     }
   }
 
-  function makeBtn() {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.setAttribute('data-fp-front-door-btn', '1');
-    b.textContent = 'Deploy CTR front door';
-    b.style.cssText = 'background:#1a4d8c;color:#e8f1ff;border:none;border-radius:8px;'
-      + 'font-size:13px;font-weight:700;padding:8px 10px;cursor:pointer;flex-shrink:0';
-    b.addEventListener('click', requestDeploy);
-    refreshLabel(b);
-    return b;
-  }
-
   function place() {
     if (document.querySelector('[data-fp-front-door-btn]')) return;
-    const hdr = document.querySelector('.hdr-row');
-    if (hdr) {
-      const ham = document.getElementById('ham-btn');
-      hdr.insertBefore(makeBtn(), ham || null);
-    } else {
-      const host = document.querySelector('.topbar') || document.querySelector('header');
-      if (host) host.appendChild(makeBtn());
-    }
     const nav = document.getElementById('nav-menu');
-    if (nav && !nav.querySelector('[data-fp-front-door-btn]')) {
-      const a = document.createElement('a');
-      a.href = '#';
-      a.setAttribute('data-fp-front-door-btn', '1');
-      a.textContent = 'Deploy CTR front door';
-      a.addEventListener('click', function(e){ e.preventDefault(); requestDeploy(); });
-      nav.appendChild(a);
-    }
+    if (!nav) return;
+    const a = document.createElement('a');
+    a.href = '#';
+    a.setAttribute('data-fp-front-door-btn', '1');
+    a.setAttribute('data-fp-label', 'Deploy CTR front door');
+    a.textContent = 'Deploy CTR front door';
+    a.addEventListener('click', function(e){ e.preventDefault(); requestDeploy(); });
+    nav.appendChild(a);
+    refreshLabel(a);
   }
 
   if (document.readyState === 'loading') {
