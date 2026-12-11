@@ -1083,4 +1083,244 @@ if (!window.__hamBound) {
 }
 </script>
 
+
+<script>
+(function(){
+  if (window.__fpShopifyPackBound) return;
+  window.__fpShopifyPackBound = true;
+  const SHOW = "20261213Book123";
+  const DB = (typeof _DB_BASE === 'string' && _DB_BASE)
+    ? _DB_BASE
+    : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
+  const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/shopifyPackRequest.json';
+  const PAGE = (location.pathname.split('/').pop() || 'harness');
+
+  function toast(msg, color) {
+    if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
+    alert(msg);
+  }
+
+  async function refreshLabel(btn) {
+    try {
+      const r = await fetch(URL + '?_=' + Date.now());
+      const v = r.ok ? await r.json() : null;
+      if (!v) return;
+      if (v.status === 'running') btn.textContent = 'Pack…';
+      else if (v.status === 'done') btn.textContent = 'Pack done';
+      else if (v.status === 'error') btn.textContent = 'Pack failed';
+      else if (v.status === 'requested') btn.textContent = 'Pack queued';
+      else btn.textContent = btn.getAttribute('data-fp-label') || 'Shopify pack';
+    } catch (e) {}
+  }
+
+  async function requestPack() {
+    const ok = window.confirm(
+      'Build Shopify CSV + Whatnot metafields now?\n\n' +
+      'Only after Match, ClickToPrice, and any manual prices are done.\n' +
+      'Board Box Editor should already be finished (stems frozen).\n\n' +
+      'The Mac will run characters/SEO gates and text Steve when files are ready.'
+    );
+    if (!ok) return;
+    const body = JSON.stringify({
+      status: 'requested',
+      requestedAt: new Date().toISOString(),
+      show_id: SHOW,
+      source: PAGE,
+    });
+    try {
+      const r = await fetch(URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+      });
+      if (!r.ok) { toast('Shopify pack request failed (' + r.status + ')', '#8b0000'); return; }
+      toast('Shopify pack requested. Mac is on it.', '#1a5e1a');
+      document.querySelectorAll('[data-fp-shopify-pack-btn]').forEach(function(b){
+        b.textContent = 'Pack queued';
+      });
+    } catch (e) {
+      toast('Shopify pack request failed (network)', '#8b0000');
+    }
+  }
+
+  function makeBtn(label) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-fp-shopify-pack-btn', '1');
+    b.setAttribute('data-fp-label', label);
+    b.textContent = label;
+    b.style.cssText = 'background:#0b5;color:#053;border:none;border-radius:8px;'
+      + 'font-size:12px;font-weight:700;padding:6px 8px;cursor:pointer;'
+      + 'flex:0 0 auto;white-space:nowrap;max-width:42vw;overflow:hidden;text-overflow:ellipsis';
+    b.addEventListener('click', requestPack);
+    refreshLabel(b);
+    return b;
+  }
+
+  function makeNavLink(label) {
+    const a = document.createElement('a');
+    a.href = '#';
+    a.setAttribute('data-fp-shopify-pack-btn', '1');
+    a.setAttribute('data-fp-label', label);
+    a.textContent = label;
+    a.addEventListener('click', function(e){ e.preventDefault(); requestPack(); });
+    refreshLabel(a);
+    return a;
+  }
+
+  function placeHdrRow() {
+    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return true;
+    const hdr = document.querySelector('.hdr-row');
+    const ham = document.getElementById('ham-btn');
+    if (!hdr) return false;
+    if (ham) {
+      ham.style.flexShrink = '0';
+      hdr.insertBefore(makeBtn('Shopify pack'), ham);
+    } else {
+      hdr.appendChild(makeBtn('Shopify pack'));
+    }
+    return true;
+  }
+
+  function placeOverlayTop() {
+    if (document.querySelector('button[data-fp-shopify-pack-btn]')) return true;
+    const top = document.querySelector('.top');
+    if (!top) return false;
+    top.appendChild(makeBtn('Shopify pack'));
+    return true;
+  }
+
+  function placeNavMenu() {
+    const nav = document.getElementById('nav-menu');
+    if (!nav || nav.querySelector('[data-fp-shopify-pack-btn]')) return;
+    nav.appendChild(makeNavLink('Shopify pack'));
+  }
+
+  function place() {
+    placeHdrRow() || placeOverlayTop();
+    placeNavMenu();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', place);
+  } else {
+    place();
+  }
+  setInterval(function(){
+    document.querySelectorAll('[data-fp-shopify-pack-btn]').forEach(refreshLabel);
+  }, 15000);
+})();
+</script>
+
+
+<script>
+(function(){
+  if (window.__fpFrontDoorBound) return;
+  window.__fpFrontDoorBound = true;
+  const SHOW = "20261213Book123";
+  const DB = (typeof _DB_BASE === 'string' && _DB_BASE)
+    ? _DB_BASE
+    : 'https://fins-and-pins-click-to-claim-default-rtdb.firebaseio.com';
+  const URL = DB.replace(/\/+$/, '') + '/showConfig/' + SHOW + '/frontDoorDeployRequest.json';
+  const PAGE = (location.pathname.split('/').pop() || 'harness');
+
+  function toast(msg, color) {
+    if (typeof _fbToast === 'function') { _fbToast(msg, color || '#1a5e1a'); return; }
+    alert(msg);
+  }
+
+  async function refreshLabel(btn) {
+    try {
+      const r = await fetch(URL + '?_=' + Date.now());
+      const v = r.ok ? await r.json() : null;
+      if (!v) return;
+      if (v.status === 'running') btn.textContent = 'Front door deploying…';
+      else if (v.status === 'done') btn.textContent = 'Front door live';
+      else if (v.status === 'error') btn.textContent = 'Front door failed';
+      else if (v.status === 'requested') btn.textContent = 'Front door queued…';
+      else btn.textContent = btn.getAttribute('data-fp-label') || 'Deploy CTR front door';
+    } catch (e) {}
+  }
+
+  async function requestDeploy() {
+    const ok = window.confirm(
+      'Deploy CTR front door now?\n\n' +
+      'Only AFTER you imported the Shopify product CSV + Whatnot metafield CSV\n' +
+      'and published products to Headless / Online Store.\n\n' +
+      'The Mac will build boards from the pricing Overlay stems, fill Shopify GIDs,\n' +
+      'and run a FULL wrangler deploy (refuses partial public/).'
+    );
+    if (!ok) return;
+    const body = JSON.stringify({
+      status: 'requested',
+      requestedAt: new Date().toISOString(),
+      show_id: SHOW,
+      source: PAGE,
+    });
+    try {
+      const r = await fetch(URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+      });
+      if (!r.ok) { toast('Front door request failed (' + r.status + ')', '#8b0000'); return; }
+      toast('Front door deploy requested. Mac is on it.', '#1a5e1a');
+      document.querySelectorAll('[data-fp-front-door-btn]').forEach(function(b){
+        b.textContent = 'Front door queued…';
+      });
+    } catch (e) {
+      toast('Front door request failed (network)', '#8b0000');
+    }
+  }
+
+  function makeNavLink(label) {
+    const a = document.createElement('a');
+    a.href = '#';
+    a.setAttribute('data-fp-front-door-btn', '1');
+    a.setAttribute('data-fp-label', label);
+    a.textContent = label;
+    a.addEventListener('click', function(e){ e.preventDefault(); requestDeploy(); });
+    refreshLabel(a);
+    return a;
+  }
+
+  function makeTopBtn(label) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn';
+    b.setAttribute('data-fp-front-door-btn', '1');
+    b.setAttribute('data-fp-label', label);
+    b.textContent = label;
+    b.style.cssText = 'background:#333;color:#ddd;border:1px solid #555;border-radius:8px;'
+      + 'font-size:12px;font-weight:600;padding:6px 8px;cursor:pointer;white-space:nowrap';
+    b.addEventListener('click', requestDeploy);
+    refreshLabel(b);
+    return b;
+  }
+
+  function place() {
+    if (document.querySelector('[data-fp-front-door-btn]')) return;
+    const nav = document.getElementById('nav-menu');
+    if (nav) {
+      nav.appendChild(makeNavLink('Deploy CTR front door'));
+      return;
+    }
+    // Overlay has .top, not a hamburger menu.
+    const top = document.querySelector('.top');
+    if (top) {
+      top.appendChild(makeTopBtn('Deploy CTR front door'));
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', place);
+  } else {
+    place();
+  }
+  setInterval(function(){
+    document.querySelectorAll('[data-fp-front-door-btn]').forEach(refreshLabel);
+  }, 15000);
+})();
+</script>
+
 </body></html>
