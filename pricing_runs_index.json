@@ -1,12 +1,12 @@
 {
   "runs": [
     {
-      "folder": "PriceCollection_20261211_0008",
-      "label": "20261211_0008",
-      "sort_key": "20261211_0008",
-      "overlay_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_0008/testing_ui_visual_baseline/index.html",
-      "thumb_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_0008/testing_ui_visual_baseline/assets/boards/IMG_3448.JPG",
-      "test_run_id": "test_PriceCollection_20261211_0008_visual_baseline",
+      "folder": "PriceCollection_20261211_1246",
+      "label": "20261211_1246",
+      "sort_key": "20261211_1246",
+      "overlay_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_1246/testing_ui_visual_baseline/index.html",
+      "thumb_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_1246/testing_ui_visual_baseline/assets/boards/IMG_3491.JPG",
+      "test_run_id": "test_PriceCollection_20261211_1246_visual_baseline",
       "approach_id": "visual_baseline",
       "has_share_lexi": true,
       "value_usd": 0,
@@ -18,6 +18,26 @@
       "pins_match": 0,
       "pins_priced": 0,
       "pins_nap": 0,
+      "price_source": "firebase"
+    },
+    {
+      "folder": "PriceCollection_20261211_0008",
+      "label": "20261211_0008",
+      "sort_key": "20261211_0008",
+      "overlay_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_0008/testing_ui_visual_baseline/index.html",
+      "thumb_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261211_0008/testing_ui_visual_baseline/assets/boards/IMG_3448.JPG",
+      "test_run_id": "test_PriceCollection_20261211_0008_visual_baseline",
+      "approach_id": "visual_baseline",
+      "has_share_lexi": true,
+      "value_usd": 14609.0,
+      "pin_count": 326,
+      "per_pin_usd": 44.81,
+      "half_value_usd": 7304.5,
+      "pct_complete": 52.1,
+      "pins_total": 651,
+      "pins_match": 319,
+      "pins_priced": 2,
+      "pins_nap": 18,
       "price_source": "firebase"
     },
     {
@@ -221,26 +241,6 @@
       "price_source": "firebase"
     },
     {
-      "folder": "PriceCollection_20261118_211332__20261119_Books11toBoards",
-      "label": "20261119 Books11toBoards",
-      "sort_key": "20261118_211332",
-      "overlay_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261118_211332__20261119_Books11toBoards/testing_ui_visual_baseline/index.html",
-      "thumb_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261118_211332__20261119_Books11toBoards/testing_ui_visual_baseline/assets/boards/IMG_2662.JPG",
-      "test_run_id": "test_PriceCollection_20261118_211332__20261119_Books11toBoards_visual_baseline",
-      "approach_id": "visual_baseline",
-      "has_share_lexi": false,
-      "value_usd": 48280.0,
-      "pin_count": 665,
-      "per_pin_usd": 72.6,
-      "half_value_usd": 24140.0,
-      "pct_complete": 68.0,
-      "pins_total": 1017,
-      "pins_match": 656,
-      "pins_priced": 6,
-      "pins_nap": 30,
-      "price_source": "firebase"
-    },
-    {
       "folder": "PriceCollection_20261118_211332__20261119_Books06to10",
       "label": "20261119 Books06to10",
       "sort_key": "20261118_211332",
@@ -259,9 +259,29 @@
       "pins_priced": 0,
       "pins_nap": 45,
       "price_source": "firebase"
+    },
+    {
+      "folder": "PriceCollection_20261118_211332__20261119_Books11toBoards",
+      "label": "20261119 Books11toBoards",
+      "sort_key": "20261118_211332",
+      "overlay_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261118_211332__20261119_Books11toBoards/testing_ui_visual_baseline/index.html",
+      "thumb_url": "https://finsandpins.github.io/PreparingInventory/PriceCollection_20261118_211332__20261119_Books11toBoards/testing_ui_visual_baseline/assets/boards/IMG_2662.JPG",
+      "test_run_id": "test_PriceCollection_20261118_211332__20261119_Books11toBoards_visual_baseline",
+      "approach_id": "visual_baseline",
+      "has_share_lexi": false,
+      "value_usd": 48280.0,
+      "pin_count": 665,
+      "per_pin_usd": 72.6,
+      "half_value_usd": 24140.0,
+      "pct_complete": 68.0,
+      "pins_total": 1017,
+      "pins_match": 656,
+      "pins_priced": 6,
+      "pins_nap": 30,
+      "price_source": "firebase"
     }
   ],
-  "updated_iso": "2026-12-11T05:27:31+00:00",
+  "updated_iso": "2026-12-11T18:12:41+00:00",
   "keep_days": 30,
   "base_url": "https://finsandpins.github.io/PreparingInventory",
   "generated_by": "update_pricing_runs_index.py"
