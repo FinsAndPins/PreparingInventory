@@ -631,13 +631,16 @@ function _kwProxyBase() {
   if (qp) { const s = String(qp).trim(); return (s==='1'||s.toLowerCase()==='dev') ? 'http://127.0.0.1:8091' : s.replace(/\/+$/, ''); }
   return _KW_PROXY;
 }
-function _kwWarmProxy() {
+function _kwWarmProxy(force) {
+  if (force) _kwProxyReady = null;
   if (!_kwProxyReady) {
-    _kwProxyReady = fetch(_kwProxyBase() + '/health', { mode: 'cors', cache: 'no-store' })
-      .catch(() => fetch(_kwProxyBase() + '/keyword_search?q=disney+pin&limit=1', { mode: 'cors', cache: 'no-store' }))
-      .catch(() => {});
+    // /health on the hosted proxy often 404s (does not reject fetch). Warm with a real search.
+    const warmUrl = _kwProxyBase() + '/keyword_search?q=disney+pin&limit=1';
+    _kwProxyReady = fetch(warmUrl, { mode: 'cors', cache: 'no-store' })
+      .then(r => { if (!r.ok) throw new Error('warm HTTP ' + r.status); return r; })
+      .catch(() => fetch(warmUrl, { mode: 'cors', cache: 'no-store' }).catch(() => null));
   }
-  return _kwProxyReady;
+  return _kwProxyReady || Promise.resolve(null);
 }
 _kwWarmProxy();
 function _kwFetchJson(url, ms) {
@@ -754,15 +757,20 @@ document.getElementById('ebay-btn').addEventListener('click', async () => {
   const st = document.getElementById('kwStatus');
   if (!q) { if (st) st.textContent = 'Enter a search term first.'; return; }
   const searchPk = p.pk;
-  if (st) st.textContent = 'Searching…';
+  if (st) st.textContent = 'Searching (first try may take 1-2 min while the eBay proxy wakes)…';
   try {
-    const { items, lastError, apiError } = await _kwSearch(q, 50);
+    let { items, lastError, apiError } = await _kwSearch(q, 50);
+    if (lastError && lastError.name==='AbortError' && !(items&&items.length)) {
+      if (st) st.textContent = 'Proxy still waking; retrying once…';
+      await _kwWarmProxy(true);
+      ({ items, lastError, apiError } = await _kwSearch(q, 50));
+    }
     if (!displayPins[selPin] || displayPins[selPin].pk !== searchPk) return;
     p._kwPool = items; p._kwOff = 0;
     if (!items.length) {
       const parts = [];
       if (apiError) parts.push(apiError);
-      if (lastError && lastError.name==='AbortError') parts.push('Timed out — proxy may be cold-starting, try again in 1–2 min.');
+      if (lastError && lastError.name==='AbortError') parts.push('Timed out. Proxy may still be cold-starting; wait ~1 min and Search again.');
       else if (lastError) parts.push(String(lastError.message||lastError));
       parts.push('Proxy: '+_kwProxyBase());
       if (st) st.textContent = 'No results. '+parts.filter(Boolean).join(' ');

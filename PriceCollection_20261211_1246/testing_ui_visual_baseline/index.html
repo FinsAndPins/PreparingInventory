@@ -1981,7 +1981,7 @@
           try {
             const base = ebayProxyBase();
             if (!base || base.indexOf("127.0.0.1") >= 0) return;
-            fetchJsonWithTimeout(base + "/health", 120000).catch(() => {});
+            fetchJsonWithTimeout(base + "/keyword_search?q=disney+pin&limit=1", 120000).catch(() => {});
           } catch (e) {}
         }, 50);
         if (typeof firebase !== "undefined" && payload.firebase) {
