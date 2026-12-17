@@ -1,0 +1,1824 @@
+{
+  "run_id": "PriceCollection_20261216_234945__Referral3524342405__build_named",
+  "pipeline": "run_visual_baseline_pipeline_product_v1",
+  "generated_at": "2026-12-17T00:03:03",
+  "roboflow_cropping": {
+    "step": "roboflow_cropping",
+    "board_count": 33,
+    "total_wall_sec": 297.1702,
+    "boards": [
+      {
+        "board_file": "IMG_1023.JPG",
+        "img_id": "1023",
+        "pin_count": 20,
+        "roboflow_http_and_thumb_sec": 9.7339,
+        "extract_predictions_sec": 2e-05,
+        "dedupe_inject_sec": 9.3e-05,
+        "write_roboflow_json_sec": 0.000195,
+        "sort_and_local_crop_writes_sec": 0.0123,
+        "board_wall_sec": 9.7468
+      },
+      {
+        "board_file": "IMG_1024.JPG",
+        "img_id": "1024",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 9.4089,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 2.7e-05,
+        "write_roboflow_json_sec": 0.000153,
+        "sort_and_local_crop_writes_sec": 0.019,
+        "board_wall_sec": 9.4283
+      },
+      {
+        "board_file": "IMG_1025.JPG",
+        "img_id": "1025",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 9.4092,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 3e-05,
+        "write_roboflow_json_sec": 0.00015,
+        "sort_and_local_crop_writes_sec": 0.0165,
+        "board_wall_sec": 9.4262
+      },
+      {
+        "board_file": "IMG_1026.JPG",
+        "img_id": "1026",
+        "pin_count": 12,
+        "roboflow_http_and_thumb_sec": 8.9453,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 6.6e-05,
+        "write_roboflow_json_sec": 0.000169,
+        "sort_and_local_crop_writes_sec": 0.0335,
+        "board_wall_sec": 8.9792
+      },
+      {
+        "board_file": "IMG_1027.JPG",
+        "img_id": "1027",
+        "pin_count": 7,
+        "roboflow_http_and_thumb_sec": 8.8087,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 3.3e-05,
+        "write_roboflow_json_sec": 0.000153,
+        "sort_and_local_crop_writes_sec": 0.0191,
+        "board_wall_sec": 8.8283
+      },
+      {
+        "board_file": "IMG_1028.JPG",
+        "img_id": "1028",
+        "pin_count": 2,
+        "roboflow_http_and_thumb_sec": 8.8609,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 3.3e-05,
+        "write_roboflow_json_sec": 0.000143,
+        "sort_and_local_crop_writes_sec": 0.0168,
+        "board_wall_sec": 8.8782
+      },
+      {
+        "board_file": "IMG_1029.JPG",
+        "img_id": "1029",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 8.869,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 2.6e-05,
+        "write_roboflow_json_sec": 0.000169,
+        "sort_and_local_crop_writes_sec": 0.0186,
+        "board_wall_sec": 8.8881
+      },
+      {
+        "board_file": "IMG_1030.JPG",
+        "img_id": "1030",
+        "pin_count": 1,
+        "roboflow_http_and_thumb_sec": 8.8921,
+        "extract_predictions_sec": 2.8e-05,
+        "dedupe_inject_sec": 3.6e-05,
+        "write_roboflow_json_sec": 0.000164,
+        "sort_and_local_crop_writes_sec": 0.0089,
+        "board_wall_sec": 8.9015
+      },
+      {
+        "board_file": "IMG_1031.JPG",
+        "img_id": "1031",
+        "pin_count": 23,
+        "roboflow_http_and_thumb_sec": 8.9411,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 0.000123,
+        "write_roboflow_json_sec": 0.000189,
+        "sort_and_local_crop_writes_sec": 0.0359,
+        "board_wall_sec": 8.9775
+      },
+      {
+        "board_file": "IMG_1032.JPG",
+        "img_id": "1032",
+        "pin_count": 4,
+        "roboflow_http_and_thumb_sec": 9.261,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 2.9e-05,
+        "write_roboflow_json_sec": 0.000157,
+        "sort_and_local_crop_writes_sec": 0.0131,
+        "board_wall_sec": 9.2746
+      },
+      {
+        "board_file": "IMG_1033.JPG",
+        "img_id": "1033",
+        "pin_count": 15,
+        "roboflow_http_and_thumb_sec": 9.4669,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 6.7e-05,
+        "write_roboflow_json_sec": 0.000175,
+        "sort_and_local_crop_writes_sec": 0.015,
+        "board_wall_sec": 9.4824
+      },
+      {
+        "board_file": "IMG_1034.JPG",
+        "img_id": "1034",
+        "pin_count": 15,
+        "roboflow_http_and_thumb_sec": 8.9703,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 6.8e-05,
+        "write_roboflow_json_sec": 0.000174,
+        "sort_and_local_crop_writes_sec": 0.0175,
+        "board_wall_sec": 8.9883
+      },
+      {
+        "board_file": "IMG_1035.JPG",
+        "img_id": "1035",
+        "pin_count": 15,
+        "roboflow_http_and_thumb_sec": 8.8014,
+        "extract_predictions_sec": 2.6e-05,
+        "dedupe_inject_sec": 6.4e-05,
+        "write_roboflow_json_sec": 0.000177,
+        "sort_and_local_crop_writes_sec": 0.0154,
+        "board_wall_sec": 8.8175
+      },
+      {
+        "board_file": "IMG_1036.JPG",
+        "img_id": "1036",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 8.8502,
+        "extract_predictions_sec": 3e-05,
+        "dedupe_inject_sec": 2.1e-05,
+        "write_roboflow_json_sec": 0.000148,
+        "sort_and_local_crop_writes_sec": 0.0187,
+        "board_wall_sec": 8.8695
+      },
+      {
+        "board_file": "IMG_1037.JPG",
+        "img_id": "1037",
+        "pin_count": 5,
+        "roboflow_http_and_thumb_sec": 8.8484,
+        "extract_predictions_sec": 2e-05,
+        "dedupe_inject_sec": 4.2e-05,
+        "write_roboflow_json_sec": 0.000156,
+        "sort_and_local_crop_writes_sec": 0.0136,
+        "board_wall_sec": 8.8625
+      },
+      {
+        "board_file": "IMG_1038.JPG",
+        "img_id": "1038",
+        "pin_count": 7,
+        "roboflow_http_and_thumb_sec": 8.8396,
+        "extract_predictions_sec": 2.1e-05,
+        "dedupe_inject_sec": 3.4e-05,
+        "write_roboflow_json_sec": 0.000165,
+        "sort_and_local_crop_writes_sec": 0.0193,
+        "board_wall_sec": 8.8595
+      },
+      {
+        "board_file": "IMG_1040.JPG",
+        "img_id": "1040",
+        "pin_count": 2,
+        "roboflow_http_and_thumb_sec": 8.7941,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 3.4e-05,
+        "write_roboflow_json_sec": 0.000137,
+        "sort_and_local_crop_writes_sec": 0.006,
+        "board_wall_sec": 8.8006
+      },
+      {
+        "board_file": "IMG_1041.JPG",
+        "img_id": "1041",
+        "pin_count": 16,
+        "roboflow_http_and_thumb_sec": 8.8656,
+        "extract_predictions_sec": 2.1e-05,
+        "dedupe_inject_sec": 6.4e-05,
+        "write_roboflow_json_sec": 0.000186,
+        "sort_and_local_crop_writes_sec": 0.0222,
+        "board_wall_sec": 8.8883
+      },
+      {
+        "board_file": "IMG_1042.JPG",
+        "img_id": "1042",
+        "pin_count": 16,
+        "roboflow_http_and_thumb_sec": 9.3316,
+        "extract_predictions_sec": 3.4e-05,
+        "dedupe_inject_sec": 6.5e-05,
+        "write_roboflow_json_sec": 0.000186,
+        "sort_and_local_crop_writes_sec": 0.0189,
+        "board_wall_sec": 9.3511
+      },
+      {
+        "board_file": "IMG_1043.JPG",
+        "img_id": "1043",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 9.2517,
+        "extract_predictions_sec": 2.6e-05,
+        "dedupe_inject_sec": 2.7e-05,
+        "write_roboflow_json_sec": 0.000149,
+        "sort_and_local_crop_writes_sec": 0.0222,
+        "board_wall_sec": 9.2745
+      },
+      {
+        "board_file": "IMG_1044.JPG",
+        "img_id": "1044",
+        "pin_count": 9,
+        "roboflow_http_and_thumb_sec": 8.871,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 4.1e-05,
+        "write_roboflow_json_sec": 0.00018,
+        "sort_and_local_crop_writes_sec": 0.0162,
+        "board_wall_sec": 8.8879
+      },
+      {
+        "board_file": "IMG_1046.JPG",
+        "img_id": "1046",
+        "pin_count": 13,
+        "roboflow_http_and_thumb_sec": 8.7846,
+        "extract_predictions_sec": 2.1e-05,
+        "dedupe_inject_sec": 5.5e-05,
+        "write_roboflow_json_sec": 0.000177,
+        "sort_and_local_crop_writes_sec": 0.0229,
+        "board_wall_sec": 8.8081
+      },
+      {
+        "board_file": "IMG_1047.JPG",
+        "img_id": "1047",
+        "pin_count": 14,
+        "roboflow_http_and_thumb_sec": 8.9302,
+        "extract_predictions_sec": 2.9e-05,
+        "dedupe_inject_sec": 7.3e-05,
+        "write_roboflow_json_sec": 0.000176,
+        "sort_and_local_crop_writes_sec": 0.0185,
+        "board_wall_sec": 8.9494
+      },
+      {
+        "board_file": "IMG_1048.JPG",
+        "img_id": "1048",
+        "pin_count": 11,
+        "roboflow_http_and_thumb_sec": 8.7874,
+        "extract_predictions_sec": 2.6e-05,
+        "dedupe_inject_sec": 4.3e-05,
+        "write_roboflow_json_sec": 0.000181,
+        "sort_and_local_crop_writes_sec": 0.0155,
+        "board_wall_sec": 8.8036
+      },
+      {
+        "board_file": "IMG_1049.JPG",
+        "img_id": "1049",
+        "pin_count": 4,
+        "roboflow_http_and_thumb_sec": 8.7899,
+        "extract_predictions_sec": 2.7e-05,
+        "dedupe_inject_sec": 2.9e-05,
+        "write_roboflow_json_sec": 0.000337,
+        "sort_and_local_crop_writes_sec": 0.0165,
+        "board_wall_sec": 8.8072
+      },
+      {
+        "board_file": "IMG_1050.JPG",
+        "img_id": "1050",
+        "pin_count": 5,
+        "roboflow_http_and_thumb_sec": 8.7921,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 2.9e-05,
+        "write_roboflow_json_sec": 0.000161,
+        "sort_and_local_crop_writes_sec": 0.0196,
+        "board_wall_sec": 8.8123
+      },
+      {
+        "board_file": "IMG_1051.JPG",
+        "img_id": "1051",
+        "pin_count": 5,
+        "roboflow_http_and_thumb_sec": 9.2676,
+        "extract_predictions_sec": 2.3e-05,
+        "dedupe_inject_sec": 4.6e-05,
+        "write_roboflow_json_sec": 0.000149,
+        "sort_and_local_crop_writes_sec": 0.0243,
+        "board_wall_sec": 9.2925
+      },
+      {
+        "board_file": "IMG_1052.JPG",
+        "img_id": "1052",
+        "pin_count": 7,
+        "roboflow_http_and_thumb_sec": 9.1816,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 3.3e-05,
+        "write_roboflow_json_sec": 0.000156,
+        "sort_and_local_crop_writes_sec": 0.0227,
+        "board_wall_sec": 9.2049
+      },
+      {
+        "board_file": "IMG_1053.JPG",
+        "img_id": "1053",
+        "pin_count": 9,
+        "roboflow_http_and_thumb_sec": 8.7649,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 4.4e-05,
+        "write_roboflow_json_sec": 0.000164,
+        "sort_and_local_crop_writes_sec": 0.0236,
+        "board_wall_sec": 8.7891
+      },
+      {
+        "board_file": "IMG_1054.JPG",
+        "img_id": "1054",
+        "pin_count": 3,
+        "roboflow_http_and_thumb_sec": 8.8498,
+        "extract_predictions_sec": 2.7e-05,
+        "dedupe_inject_sec": 2.3e-05,
+        "write_roboflow_json_sec": 0.00016,
+        "sort_and_local_crop_writes_sec": 0.0184,
+        "board_wall_sec": 8.8688
+      },
+      {
+        "board_file": "IMG_1055.JPG",
+        "img_id": "1055",
+        "pin_count": 7,
+        "roboflow_http_and_thumb_sec": 8.7528,
+        "extract_predictions_sec": 2.4e-05,
+        "dedupe_inject_sec": 5.1e-05,
+        "write_roboflow_json_sec": 0.00016,
+        "sort_and_local_crop_writes_sec": 0.013,
+        "board_wall_sec": 8.7664
+      },
+      {
+        "board_file": "IMG_1056.JPG",
+        "img_id": "1056",
+        "pin_count": 2,
+        "roboflow_http_and_thumb_sec": 8.8087,
+        "extract_predictions_sec": 2.2e-05,
+        "dedupe_inject_sec": 2.2e-05,
+        "write_roboflow_json_sec": 0.000141,
+        "sort_and_local_crop_writes_sec": 0.0177,
+        "board_wall_sec": 8.827
+      },
+      {
+        "board_file": "IMG_1057.JPG",
+        "img_id": "1057",
+        "pin_count": 24,
+        "roboflow_http_and_thumb_sec": 8.8033,
+        "extract_predictions_sec": 2.5e-05,
+        "dedupe_inject_sec": 0.000115,
+        "write_roboflow_json_sec": 0.000198,
+        "sort_and_local_crop_writes_sec": 0.0256,
+        "board_wall_sec": 8.8297
+      }
+    ],
+    "notes": "Pin order in filenames (pin01, pin02, …) follows sort_predictions_reading_order (y then x) after optional IoU dedupe — same convention as build_testing_ui bbox index."
+  },
+  "product_v1": {
+    "crop_count": 288,
+    "approaches_loop_wall_sec": 370.3478,
+    "sum_ebay_search_sec": 291.0498,
+    "sum_phash_winner_sec": 72.0898,
+    "per_crop": [
+      {
+        "crop_filename": "img1023_pin01.jpg",
+        "ebay_search_sec": 1.5227,
+        "phash_winner_sec": 0.5925
+      },
+      {
+        "crop_filename": "img1023_pin02.jpg",
+        "ebay_search_sec": 0.8902,
+        "phash_winner_sec": 0.3626
+      },
+      {
+        "crop_filename": "img1023_pin03.jpg",
+        "ebay_search_sec": 0.9396,
+        "phash_winner_sec": 0.1123
+      },
+      {
+        "crop_filename": "img1023_pin04.jpg",
+        "ebay_search_sec": 0.8598,
+        "phash_winner_sec": 0.5423
+      },
+      {
+        "crop_filename": "img1023_pin05.jpg",
+        "ebay_search_sec": 0.8539,
+        "phash_winner_sec": 0.3984
+      },
+      {
+        "crop_filename": "img1023_pin06.jpg",
+        "ebay_search_sec": 0.9368,
+        "phash_winner_sec": 0.2507
+      },
+      {
+        "crop_filename": "img1023_pin07.jpg",
+        "ebay_search_sec": 0.9782,
+        "phash_winner_sec": 0.35
+      },
+      {
+        "crop_filename": "img1023_pin08.jpg",
+        "ebay_search_sec": 0.9633,
+        "phash_winner_sec": 0.2908
+      },
+      {
+        "crop_filename": "img1023_pin09.jpg",
+        "ebay_search_sec": 0.8706,
+        "phash_winner_sec": 0.2992
+      },
+      {
+        "crop_filename": "img1023_pin10.jpg",
+        "ebay_search_sec": 0.8892,
+        "phash_winner_sec": 0.3977
+      },
+      {
+        "crop_filename": "img1023_pin11.jpg",
+        "ebay_search_sec": 0.9708,
+        "phash_winner_sec": 0.3146
+      },
+      {
+        "crop_filename": "img1023_pin12.jpg",
+        "ebay_search_sec": 1.1829,
+        "phash_winner_sec": 0.3714
+      },
+      {
+        "crop_filename": "img1023_pin13.jpg",
+        "ebay_search_sec": 0.8748,
+        "phash_winner_sec": 0.3414
+      },
+      {
+        "crop_filename": "img1023_pin14.jpg",
+        "ebay_search_sec": 0.9592,
+        "phash_winner_sec": 0.2814
+      },
+      {
+        "crop_filename": "img1023_pin15.jpg",
+        "ebay_search_sec": 1.1543,
+        "phash_winner_sec": 0.2745
+      },
+      {
+        "crop_filename": "img1023_pin16.jpg",
+        "ebay_search_sec": 1.0518,
+        "phash_winner_sec": 0.2806
+      },
+      {
+        "crop_filename": "img1023_pin17.jpg",
+        "ebay_search_sec": 0.9918,
+        "phash_winner_sec": 0.227
+      },
+      {
+        "crop_filename": "img1023_pin18.jpg",
+        "ebay_search_sec": 0.8558,
+        "phash_winner_sec": 0.4786
+      },
+      {
+        "crop_filename": "img1023_pin19.jpg",
+        "ebay_search_sec": 0.867,
+        "phash_winner_sec": 0.2775
+      },
+      {
+        "crop_filename": "img1023_pin20.jpg",
+        "ebay_search_sec": 0.9114,
+        "phash_winner_sec": 0.2674
+      },
+      {
+        "crop_filename": "img1024_pin01.jpg",
+        "ebay_search_sec": 1.1347,
+        "phash_winner_sec": 0.3421
+      },
+      {
+        "crop_filename": "img1024_pin02.jpg",
+        "ebay_search_sec": 1.045,
+        "phash_winner_sec": 0.4105
+      },
+      {
+        "crop_filename": "img1024_pin03.jpg",
+        "ebay_search_sec": 0.887,
+        "phash_winner_sec": 0.3419
+      },
+      {
+        "crop_filename": "img1025_pin01.jpg",
+        "ebay_search_sec": 1.0485,
+        "phash_winner_sec": 0.4563
+      },
+      {
+        "crop_filename": "img1025_pin02.jpg",
+        "ebay_search_sec": 1.0046,
+        "phash_winner_sec": 0.3701
+      },
+      {
+        "crop_filename": "img1025_pin03.jpg",
+        "ebay_search_sec": 0.8903,
+        "phash_winner_sec": 0.2823
+      },
+      {
+        "crop_filename": "img1026_pin01.jpg",
+        "ebay_search_sec": 0.889,
+        "phash_winner_sec": 0.3296
+      },
+      {
+        "crop_filename": "img1026_pin02.jpg",
+        "ebay_search_sec": 0.793,
+        "phash_winner_sec": 0.2479
+      },
+      {
+        "crop_filename": "img1026_pin03.jpg",
+        "ebay_search_sec": 0.8419,
+        "phash_winner_sec": 0.2742
+      },
+      {
+        "crop_filename": "img1026_pin04.jpg",
+        "ebay_search_sec": 0.8741,
+        "phash_winner_sec": 0.2617
+      },
+      {
+        "crop_filename": "img1026_pin05.jpg",
+        "ebay_search_sec": 0.8376,
+        "phash_winner_sec": 0.3787
+      },
+      {
+        "crop_filename": "img1026_pin06.jpg",
+        "ebay_search_sec": 0.9361,
+        "phash_winner_sec": 0.2883
+      },
+      {
+        "crop_filename": "img1026_pin07.jpg",
+        "ebay_search_sec": 0.8745,
+        "phash_winner_sec": 0.312
+      },
+      {
+        "crop_filename": "img1026_pin08.jpg",
+        "ebay_search_sec": 0.88,
+        "phash_winner_sec": 0.3301
+      },
+      {
+        "crop_filename": "img1026_pin09.jpg",
+        "ebay_search_sec": 0.927,
+        "phash_winner_sec": 0.3444
+      },
+      {
+        "crop_filename": "img1026_pin10.jpg",
+        "ebay_search_sec": 1.0027,
+        "phash_winner_sec": 0.2828
+      },
+      {
+        "crop_filename": "img1026_pin11.jpg",
+        "ebay_search_sec": 0.8108,
+        "phash_winner_sec": 0.4064
+      },
+      {
+        "crop_filename": "img1026_pin12.jpg",
+        "ebay_search_sec": 0.9303,
+        "phash_winner_sec": 0.2452
+      },
+      {
+        "crop_filename": "img1027_pin01.jpg",
+        "ebay_search_sec": 1.2763,
+        "phash_winner_sec": 0.3399
+      },
+      {
+        "crop_filename": "img1027_pin02.jpg",
+        "ebay_search_sec": 0.8108,
+        "phash_winner_sec": 0.3536
+      },
+      {
+        "crop_filename": "img1027_pin03.jpg",
+        "ebay_search_sec": 0.965,
+        "phash_winner_sec": 0.3666
+      },
+      {
+        "crop_filename": "img1027_pin04.jpg",
+        "ebay_search_sec": 0.8148,
+        "phash_winner_sec": 0.1671
+      },
+      {
+        "crop_filename": "img1027_pin05.jpg",
+        "ebay_search_sec": 1.0303,
+        "phash_winner_sec": 0.3423
+      },
+      {
+        "crop_filename": "img1027_pin06.jpg",
+        "ebay_search_sec": 0.9096,
+        "phash_winner_sec": 0.3529
+      },
+      {
+        "crop_filename": "img1027_pin07.jpg",
+        "ebay_search_sec": 0.7868,
+        "phash_winner_sec": 0.2867
+      },
+      {
+        "crop_filename": "img1028_pin01.jpg",
+        "ebay_search_sec": 0.875,
+        "phash_winner_sec": 0.4007
+      },
+      {
+        "crop_filename": "img1028_pin02.jpg",
+        "ebay_search_sec": 0.8925,
+        "phash_winner_sec": 0.3312
+      },
+      {
+        "crop_filename": "img1029_pin01.jpg",
+        "ebay_search_sec": 0.8419,
+        "phash_winner_sec": 0.1963
+      },
+      {
+        "crop_filename": "img1029_pin02.jpg",
+        "ebay_search_sec": 0.9316,
+        "phash_winner_sec": 0.2949
+      },
+      {
+        "crop_filename": "img1029_pin03.jpg",
+        "ebay_search_sec": 0.8594,
+        "phash_winner_sec": 0.3778
+      },
+      {
+        "crop_filename": "img1030_pin01.jpg",
+        "ebay_search_sec": 1.0362,
+        "phash_winner_sec": 0.4084
+      },
+      {
+        "crop_filename": "img1031_pin01.jpg",
+        "ebay_search_sec": 0.8013,
+        "phash_winner_sec": 0.325
+      },
+      {
+        "crop_filename": "img1031_pin02.jpg",
+        "ebay_search_sec": 0.8148,
+        "phash_winner_sec": 0.2487
+      },
+      {
+        "crop_filename": "img1031_pin03.jpg",
+        "ebay_search_sec": 0.8904,
+        "phash_winner_sec": 0.2631
+      },
+      {
+        "crop_filename": "img1031_pin04.jpg",
+        "ebay_search_sec": 0.9959,
+        "phash_winner_sec": 0.4787
+      },
+      {
+        "crop_filename": "img1031_pin05.jpg",
+        "ebay_search_sec": 1.0344,
+        "phash_winner_sec": 0.3457
+      },
+      {
+        "crop_filename": "img1031_pin06.jpg",
+        "ebay_search_sec": 0.9965,
+        "phash_winner_sec": 0.4925
+      },
+      {
+        "crop_filename": "img1031_pin07.jpg",
+        "ebay_search_sec": 0.8691,
+        "phash_winner_sec": 0.2485
+      },
+      {
+        "crop_filename": "img1031_pin08.jpg",
+        "ebay_search_sec": 0.975,
+        "phash_winner_sec": 0.2596
+      },
+      {
+        "crop_filename": "img1031_pin09.jpg",
+        "ebay_search_sec": 0.8871,
+        "phash_winner_sec": 0.173
+      },
+      {
+        "crop_filename": "img1031_pin10.jpg",
+        "ebay_search_sec": 0.9193,
+        "phash_winner_sec": 0.3231
+      },
+      {
+        "crop_filename": "img1031_pin11.jpg",
+        "ebay_search_sec": 0.9573,
+        "phash_winner_sec": 0.3167
+      },
+      {
+        "crop_filename": "img1031_pin12.jpg",
+        "ebay_search_sec": 1.2973,
+        "phash_winner_sec": 0.33
+      },
+      {
+        "crop_filename": "img1031_pin13.jpg",
+        "ebay_search_sec": 0.935,
+        "phash_winner_sec": 0.4876
+      },
+      {
+        "crop_filename": "img1031_pin14.jpg",
+        "ebay_search_sec": 1.113,
+        "phash_winner_sec": 0.2759
+      },
+      {
+        "crop_filename": "img1031_pin15.jpg",
+        "ebay_search_sec": 0.8562,
+        "phash_winner_sec": 0.2773
+      },
+      {
+        "crop_filename": "img1031_pin16.jpg",
+        "ebay_search_sec": 0.8473,
+        "phash_winner_sec": 0.3056
+      },
+      {
+        "crop_filename": "img1031_pin17.jpg",
+        "ebay_search_sec": 0.8543,
+        "phash_winner_sec": 0.4045
+      },
+      {
+        "crop_filename": "img1031_pin18.jpg",
+        "ebay_search_sec": 0.8392,
+        "phash_winner_sec": 0.4532
+      },
+      {
+        "crop_filename": "img1031_pin19.jpg",
+        "ebay_search_sec": 0.915,
+        "phash_winner_sec": 0.5575
+      },
+      {
+        "crop_filename": "img1031_pin20.jpg",
+        "ebay_search_sec": 1.2145,
+        "phash_winner_sec": 0.2141
+      },
+      {
+        "crop_filename": "img1031_pin21.jpg",
+        "ebay_search_sec": 0.9058,
+        "phash_winner_sec": 0.1448
+      },
+      {
+        "crop_filename": "img1031_pin22.jpg",
+        "ebay_search_sec": 0.8592,
+        "phash_winner_sec": 0.369
+      },
+      {
+        "crop_filename": "img1031_pin23.jpg",
+        "ebay_search_sec": 0.8559,
+        "phash_winner_sec": 0.3426
+      },
+      {
+        "crop_filename": "img1032_pin01.jpg",
+        "ebay_search_sec": 0.9141,
+        "phash_winner_sec": 0.22
+      },
+      {
+        "crop_filename": "img1032_pin02.jpg",
+        "ebay_search_sec": 1.0581,
+        "phash_winner_sec": 0.3098
+      },
+      {
+        "crop_filename": "img1032_pin03.jpg",
+        "ebay_search_sec": 0.9269,
+        "phash_winner_sec": 0.2558
+      },
+      {
+        "crop_filename": "img1032_pin04.jpg",
+        "ebay_search_sec": 0.8693,
+        "phash_winner_sec": 0.2382
+      },
+      {
+        "crop_filename": "img1033_pin01.jpg",
+        "ebay_search_sec": 0.9182,
+        "phash_winner_sec": 0.3417
+      },
+      {
+        "crop_filename": "img1033_pin02.jpg",
+        "ebay_search_sec": 0.8073,
+        "phash_winner_sec": 0.2343
+      },
+      {
+        "crop_filename": "img1033_pin03.jpg",
+        "ebay_search_sec": 0.9295,
+        "phash_winner_sec": 0.3141
+      },
+      {
+        "crop_filename": "img1033_pin04.jpg",
+        "ebay_search_sec": 1.0294,
+        "phash_winner_sec": 0.5201
+      },
+      {
+        "crop_filename": "img1033_pin05.jpg",
+        "ebay_search_sec": 0.9499,
+        "phash_winner_sec": 0.3534
+      },
+      {
+        "crop_filename": "img1033_pin06.jpg",
+        "ebay_search_sec": 1.0967,
+        "phash_winner_sec": 0.4088
+      },
+      {
+        "crop_filename": "img1033_pin07.jpg",
+        "ebay_search_sec": 0.7342,
+        "phash_winner_sec": 0.3243
+      },
+      {
+        "crop_filename": "img1033_pin08.jpg",
+        "ebay_search_sec": 0.9081,
+        "phash_winner_sec": 0.335
+      },
+      {
+        "crop_filename": "img1033_pin09.jpg",
+        "ebay_search_sec": 0.8935,
+        "phash_winner_sec": 0.4013
+      },
+      {
+        "crop_filename": "img1033_pin10.jpg",
+        "ebay_search_sec": 1.0993,
+        "phash_winner_sec": 0.2981
+      },
+      {
+        "crop_filename": "img1033_pin11.jpg",
+        "ebay_search_sec": 0.9223,
+        "phash_winner_sec": 0.2732
+      },
+      {
+        "crop_filename": "img1033_pin12.jpg",
+        "ebay_search_sec": 0.8156,
+        "phash_winner_sec": 0.2888
+      },
+      {
+        "crop_filename": "img1033_pin13.jpg",
+        "ebay_search_sec": 0.776,
+        "phash_winner_sec": 0.415
+      },
+      {
+        "crop_filename": "img1033_pin14.jpg",
+        "ebay_search_sec": 1.0046,
+        "phash_winner_sec": 0.2769
+      },
+      {
+        "crop_filename": "img1033_pin15.jpg",
+        "ebay_search_sec": 1.2715,
+        "phash_winner_sec": 0.291
+      },
+      {
+        "crop_filename": "img1034_pin01.jpg",
+        "ebay_search_sec": 0.8553,
+        "phash_winner_sec": 0.3734
+      },
+      {
+        "crop_filename": "img1034_pin02.jpg",
+        "ebay_search_sec": 1.019,
+        "phash_winner_sec": 0.3084
+      },
+      {
+        "crop_filename": "img1034_pin03.jpg",
+        "ebay_search_sec": 0.7489,
+        "phash_winner_sec": 0.2748
+      },
+      {
+        "crop_filename": "img1034_pin04.jpg",
+        "ebay_search_sec": 0.9246,
+        "phash_winner_sec": 0.3249
+      },
+      {
+        "crop_filename": "img1034_pin05.jpg",
+        "ebay_search_sec": 0.8215,
+        "phash_winner_sec": 0.1156
+      },
+      {
+        "crop_filename": "img1034_pin06.jpg",
+        "ebay_search_sec": 1.1008,
+        "phash_winner_sec": 0.284
+      },
+      {
+        "crop_filename": "img1034_pin07.jpg",
+        "ebay_search_sec": 0.8713,
+        "phash_winner_sec": 0.4094
+      },
+      {
+        "crop_filename": "img1034_pin08.jpg",
+        "ebay_search_sec": 0.9146,
+        "phash_winner_sec": 0.0998
+      },
+      {
+        "crop_filename": "img1034_pin09.jpg",
+        "ebay_search_sec": 0.8271,
+        "phash_winner_sec": 0.4127
+      },
+      {
+        "crop_filename": "img1034_pin10.jpg",
+        "ebay_search_sec": 0.8185,
+        "phash_winner_sec": 0.1
+      },
+      {
+        "crop_filename": "img1034_pin11.jpg",
+        "ebay_search_sec": 0.885,
+        "phash_winner_sec": 0.1023
+      },
+      {
+        "crop_filename": "img1034_pin12.jpg",
+        "ebay_search_sec": 0.9662,
+        "phash_winner_sec": 0.1762
+      },
+      {
+        "crop_filename": "img1034_pin13.jpg",
+        "ebay_search_sec": 0.9137,
+        "phash_winner_sec": 0.2259
+      },
+      {
+        "crop_filename": "img1034_pin14.jpg",
+        "ebay_search_sec": 0.9568,
+        "phash_winner_sec": 0.1887
+      },
+      {
+        "crop_filename": "img1034_pin15.jpg",
+        "ebay_search_sec": 0.8326,
+        "phash_winner_sec": 0.1806
+      },
+      {
+        "crop_filename": "img1035_pin01.jpg",
+        "ebay_search_sec": 0.9386,
+        "phash_winner_sec": 0.1047
+      },
+      {
+        "crop_filename": "img1035_pin02.jpg",
+        "ebay_search_sec": 0.7933,
+        "phash_winner_sec": 0.1635
+      },
+      {
+        "crop_filename": "img1035_pin03.jpg",
+        "ebay_search_sec": 0.8633,
+        "phash_winner_sec": 0.2163
+      },
+      {
+        "crop_filename": "img1035_pin04.jpg",
+        "ebay_search_sec": 0.9261,
+        "phash_winner_sec": 0.09
+      },
+      {
+        "crop_filename": "img1035_pin05.jpg",
+        "ebay_search_sec": 0.8873,
+        "phash_winner_sec": 0.089
+      },
+      {
+        "crop_filename": "img1035_pin06.jpg",
+        "ebay_search_sec": 0.8614,
+        "phash_winner_sec": 0.1861
+      },
+      {
+        "crop_filename": "img1035_pin07.jpg",
+        "ebay_search_sec": 0.8487,
+        "phash_winner_sec": 0.2443
+      },
+      {
+        "crop_filename": "img1035_pin08.jpg",
+        "ebay_search_sec": 0.8513,
+        "phash_winner_sec": 0.248
+      },
+      {
+        "crop_filename": "img1035_pin09.jpg",
+        "ebay_search_sec": 0.9574,
+        "phash_winner_sec": 0.1978
+      },
+      {
+        "crop_filename": "img1035_pin10.jpg",
+        "ebay_search_sec": 0.9541,
+        "phash_winner_sec": 0.177
+      },
+      {
+        "crop_filename": "img1035_pin11.jpg",
+        "ebay_search_sec": 0.8043,
+        "phash_winner_sec": 0.1668
+      },
+      {
+        "crop_filename": "img1035_pin12.jpg",
+        "ebay_search_sec": 1.1445,
+        "phash_winner_sec": 0.2104
+      },
+      {
+        "crop_filename": "img1035_pin13.jpg",
+        "ebay_search_sec": 0.8586,
+        "phash_winner_sec": 0.1641
+      },
+      {
+        "crop_filename": "img1035_pin14.jpg",
+        "ebay_search_sec": 0.9225,
+        "phash_winner_sec": 0.1637
+      },
+      {
+        "crop_filename": "img1035_pin15.jpg",
+        "ebay_search_sec": 0.7794,
+        "phash_winner_sec": 0.1887
+      },
+      {
+        "crop_filename": "img1036_pin01.jpg",
+        "ebay_search_sec": 0.8523,
+        "phash_winner_sec": 0.1886
+      },
+      {
+        "crop_filename": "img1036_pin02.jpg",
+        "ebay_search_sec": 0.9483,
+        "phash_winner_sec": 0.1902
+      },
+      {
+        "crop_filename": "img1036_pin03.jpg",
+        "ebay_search_sec": 1.2271,
+        "phash_winner_sec": 0.1727
+      },
+      {
+        "crop_filename": "img1037_pin01.jpg",
+        "ebay_search_sec": 0.8979,
+        "phash_winner_sec": 0.1697
+      },
+      {
+        "crop_filename": "img1037_pin02.jpg",
+        "ebay_search_sec": 0.8559,
+        "phash_winner_sec": 0.1675
+      },
+      {
+        "crop_filename": "img1037_pin03.jpg",
+        "ebay_search_sec": 1.0367,
+        "phash_winner_sec": 0.164
+      },
+      {
+        "crop_filename": "img1037_pin04.jpg",
+        "ebay_search_sec": 0.8365,
+        "phash_winner_sec": 0.159
+      },
+      {
+        "crop_filename": "img1037_pin05.jpg",
+        "ebay_search_sec": 1.0573,
+        "phash_winner_sec": 0.1681
+      },
+      {
+        "crop_filename": "img1038_pin01.jpg",
+        "ebay_search_sec": 0.8509,
+        "phash_winner_sec": 0.1743
+      },
+      {
+        "crop_filename": "img1038_pin02.jpg",
+        "ebay_search_sec": 0.8355,
+        "phash_winner_sec": 0.1748
+      },
+      {
+        "crop_filename": "img1038_pin03.jpg",
+        "ebay_search_sec": 0.837,
+        "phash_winner_sec": 0.1029
+      },
+      {
+        "crop_filename": "img1038_pin04.jpg",
+        "ebay_search_sec": 0.9361,
+        "phash_winner_sec": 0.241
+      },
+      {
+        "crop_filename": "img1038_pin05.jpg",
+        "ebay_search_sec": 0.9339,
+        "phash_winner_sec": 0.1094
+      },
+      {
+        "crop_filename": "img1038_pin06.jpg",
+        "ebay_search_sec": 0.9048,
+        "phash_winner_sec": 0.171
+      },
+      {
+        "crop_filename": "img1038_pin07.jpg",
+        "ebay_search_sec": 0.8413,
+        "phash_winner_sec": 0.1945
+      },
+      {
+        "crop_filename": "img1040_pin01.jpg",
+        "ebay_search_sec": 0.7802,
+        "phash_winner_sec": 0.2079
+      },
+      {
+        "crop_filename": "img1040_pin02.jpg",
+        "ebay_search_sec": 0.8787,
+        "phash_winner_sec": 0.2291
+      },
+      {
+        "crop_filename": "img1041_pin01.jpg",
+        "ebay_search_sec": 0.9328,
+        "phash_winner_sec": 0.1934
+      },
+      {
+        "crop_filename": "img1041_pin02.jpg",
+        "ebay_search_sec": 0.8681,
+        "phash_winner_sec": 0.1675
+      },
+      {
+        "crop_filename": "img1041_pin03.jpg",
+        "ebay_search_sec": 0.811,
+        "phash_winner_sec": 0.1714
+      },
+      {
+        "crop_filename": "img1041_pin04.jpg",
+        "ebay_search_sec": 0.8952,
+        "phash_winner_sec": 0.1833
+      },
+      {
+        "crop_filename": "img1041_pin05.jpg",
+        "ebay_search_sec": 0.8219,
+        "phash_winner_sec": 0.1801
+      },
+      {
+        "crop_filename": "img1041_pin06.jpg",
+        "ebay_search_sec": 0.831,
+        "phash_winner_sec": 0.1902
+      },
+      {
+        "crop_filename": "img1041_pin07.jpg",
+        "ebay_search_sec": 0.8366,
+        "phash_winner_sec": 0.1918
+      },
+      {
+        "crop_filename": "img1041_pin08.jpg",
+        "ebay_search_sec": 0.8652,
+        "phash_winner_sec": 0.1817
+      },
+      {
+        "crop_filename": "img1041_pin09.jpg",
+        "ebay_search_sec": 0.9861,
+        "phash_winner_sec": 0.1695
+      },
+      {
+        "crop_filename": "img1041_pin10.jpg",
+        "ebay_search_sec": 0.8657,
+        "phash_winner_sec": 0.1726
+      },
+      {
+        "crop_filename": "img1041_pin11.jpg",
+        "ebay_search_sec": 0.8433,
+        "phash_winner_sec": 0.1742
+      },
+      {
+        "crop_filename": "img1041_pin12.jpg",
+        "ebay_search_sec": 0.8766,
+        "phash_winner_sec": 0.2386
+      },
+      {
+        "crop_filename": "img1041_pin13.jpg",
+        "ebay_search_sec": 0.931,
+        "phash_winner_sec": 0.0828
+      },
+      {
+        "crop_filename": "img1041_pin14.jpg",
+        "ebay_search_sec": 0.8733,
+        "phash_winner_sec": 0.1798
+      },
+      {
+        "crop_filename": "img1041_pin15.jpg",
+        "ebay_search_sec": 1.3667,
+        "phash_winner_sec": 0.0761
+      },
+      {
+        "crop_filename": "img1041_pin16.jpg",
+        "ebay_search_sec": 0.8478,
+        "phash_winner_sec": 0.0737
+      },
+      {
+        "crop_filename": "img1042_pin01.jpg",
+        "ebay_search_sec": 0.944,
+        "phash_winner_sec": 0.1599
+      },
+      {
+        "crop_filename": "img1042_pin02.jpg",
+        "ebay_search_sec": 0.8609,
+        "phash_winner_sec": 0.175
+      },
+      {
+        "crop_filename": "img1042_pin03.jpg",
+        "ebay_search_sec": 1.1065,
+        "phash_winner_sec": 0.188
+      },
+      {
+        "crop_filename": "img1042_pin04.jpg",
+        "ebay_search_sec": 0.9616,
+        "phash_winner_sec": 0.1927
+      },
+      {
+        "crop_filename": "img1042_pin05.jpg",
+        "ebay_search_sec": 1.0757,
+        "phash_winner_sec": 0.2084
+      },
+      {
+        "crop_filename": "img1042_pin06.jpg",
+        "ebay_search_sec": 0.9002,
+        "phash_winner_sec": 0.1934
+      },
+      {
+        "crop_filename": "img1042_pin07.jpg",
+        "ebay_search_sec": 0.7722,
+        "phash_winner_sec": 0.1733
+      },
+      {
+        "crop_filename": "img1042_pin08.jpg",
+        "ebay_search_sec": 1.2615,
+        "phash_winner_sec": 0.1542
+      },
+      {
+        "crop_filename": "img1042_pin09.jpg",
+        "ebay_search_sec": 1.0769,
+        "phash_winner_sec": 0.1805
+      },
+      {
+        "crop_filename": "img1042_pin10.jpg",
+        "ebay_search_sec": 1.0777,
+        "phash_winner_sec": 0.3837
+      },
+      {
+        "crop_filename": "img1042_pin11.jpg",
+        "ebay_search_sec": 0.9517,
+        "phash_winner_sec": 0.2467
+      },
+      {
+        "crop_filename": "img1042_pin12.jpg",
+        "ebay_search_sec": 0.9526,
+        "phash_winner_sec": 0.2419
+      },
+      {
+        "crop_filename": "img1042_pin13.jpg",
+        "ebay_search_sec": 0.8527,
+        "phash_winner_sec": 0.175
+      },
+      {
+        "crop_filename": "img1042_pin14.jpg",
+        "ebay_search_sec": 1.1397,
+        "phash_winner_sec": 0.2352
+      },
+      {
+        "crop_filename": "img1042_pin15.jpg",
+        "ebay_search_sec": 0.9109,
+        "phash_winner_sec": 0.2252
+      },
+      {
+        "crop_filename": "img1042_pin16.jpg",
+        "ebay_search_sec": 0.9092,
+        "phash_winner_sec": 0.1835
+      },
+      {
+        "crop_filename": "img1043_pin01.jpg",
+        "ebay_search_sec": 0.883,
+        "phash_winner_sec": 0.2271
+      },
+      {
+        "crop_filename": "img1043_pin02.jpg",
+        "ebay_search_sec": 0.9462,
+        "phash_winner_sec": 0.2603
+      },
+      {
+        "crop_filename": "img1043_pin03.jpg",
+        "ebay_search_sec": 0.971,
+        "phash_winner_sec": 0.2004
+      },
+      {
+        "crop_filename": "img1044_pin01.jpg",
+        "ebay_search_sec": 1.0873,
+        "phash_winner_sec": 0.1802
+      },
+      {
+        "crop_filename": "img1044_pin02.jpg",
+        "ebay_search_sec": 0.8382,
+        "phash_winner_sec": 0.2742
+      },
+      {
+        "crop_filename": "img1044_pin03.jpg",
+        "ebay_search_sec": 0.8433,
+        "phash_winner_sec": 0.0748
+      },
+      {
+        "crop_filename": "img1044_pin04.jpg",
+        "ebay_search_sec": 0.7814,
+        "phash_winner_sec": 0.1796
+      },
+      {
+        "crop_filename": "img1044_pin05.jpg",
+        "ebay_search_sec": 0.8334,
+        "phash_winner_sec": 0.1797
+      },
+      {
+        "crop_filename": "img1044_pin06.jpg",
+        "ebay_search_sec": 0.9707,
+        "phash_winner_sec": 0.1728
+      },
+      {
+        "crop_filename": "img1044_pin07.jpg",
+        "ebay_search_sec": 0.8967,
+        "phash_winner_sec": 0.1782
+      },
+      {
+        "crop_filename": "img1044_pin08.jpg",
+        "ebay_search_sec": 0.782,
+        "phash_winner_sec": 0.1962
+      },
+      {
+        "crop_filename": "img1044_pin09.jpg",
+        "ebay_search_sec": 0.9421,
+        "phash_winner_sec": 0.2292
+      },
+      {
+        "crop_filename": "img1046_pin01.jpg",
+        "ebay_search_sec": 0.9014,
+        "phash_winner_sec": 0.2186
+      },
+      {
+        "crop_filename": "img1046_pin02.jpg",
+        "ebay_search_sec": 0.8267,
+        "phash_winner_sec": 0.1843
+      },
+      {
+        "crop_filename": "img1046_pin03.jpg",
+        "ebay_search_sec": 0.813,
+        "phash_winner_sec": 0.2042
+      },
+      {
+        "crop_filename": "img1046_pin04.jpg",
+        "ebay_search_sec": 0.9261,
+        "phash_winner_sec": 0.0795
+      },
+      {
+        "crop_filename": "img1046_pin05.jpg",
+        "ebay_search_sec": 0.8888,
+        "phash_winner_sec": 0.1632
+      },
+      {
+        "crop_filename": "img1046_pin06.jpg",
+        "ebay_search_sec": 0.8754,
+        "phash_winner_sec": 0.1728
+      },
+      {
+        "crop_filename": "img1046_pin07.jpg",
+        "ebay_search_sec": 0.8909,
+        "phash_winner_sec": 0.3389
+      },
+      {
+        "crop_filename": "img1046_pin08.jpg",
+        "ebay_search_sec": 0.8769,
+        "phash_winner_sec": 0.1693
+      },
+      {
+        "crop_filename": "img1046_pin09.jpg",
+        "ebay_search_sec": 0.8981,
+        "phash_winner_sec": 0.1776
+      },
+      {
+        "crop_filename": "img1046_pin10.jpg",
+        "ebay_search_sec": 0.8543,
+        "phash_winner_sec": 0.2392
+      },
+      {
+        "crop_filename": "img1046_pin11.jpg",
+        "ebay_search_sec": 0.8306,
+        "phash_winner_sec": 0.1773
+      },
+      {
+        "crop_filename": "img1046_pin12.jpg",
+        "ebay_search_sec": 0.7809,
+        "phash_winner_sec": 0.0969
+      },
+      {
+        "crop_filename": "img1046_pin13.jpg",
+        "ebay_search_sec": 0.9683,
+        "phash_winner_sec": 0.1081
+      },
+      {
+        "crop_filename": "img1047_pin01.jpg",
+        "ebay_search_sec": 0.9764,
+        "phash_winner_sec": 0.0965
+      },
+      {
+        "crop_filename": "img1047_pin02.jpg",
+        "ebay_search_sec": 0.8814,
+        "phash_winner_sec": 0.1786
+      },
+      {
+        "crop_filename": "img1047_pin03.jpg",
+        "ebay_search_sec": 1.0188,
+        "phash_winner_sec": 0.5346
+      },
+      {
+        "crop_filename": "img1047_pin04.jpg",
+        "ebay_search_sec": 0.7499,
+        "phash_winner_sec": 0.2027
+      },
+      {
+        "crop_filename": "img1047_pin05.jpg",
+        "ebay_search_sec": 0.7916,
+        "phash_winner_sec": 0.2212
+      },
+      {
+        "crop_filename": "img1047_pin06.jpg",
+        "ebay_search_sec": 0.753,
+        "phash_winner_sec": 0.1917
+      },
+      {
+        "crop_filename": "img1047_pin07.jpg",
+        "ebay_search_sec": 0.908,
+        "phash_winner_sec": 0.1729
+      },
+      {
+        "crop_filename": "img1047_pin08.jpg",
+        "ebay_search_sec": 0.8134,
+        "phash_winner_sec": 0.1828
+      },
+      {
+        "crop_filename": "img1047_pin09.jpg",
+        "ebay_search_sec": 0.8164,
+        "phash_winner_sec": 0.1927
+      },
+      {
+        "crop_filename": "img1047_pin10.jpg",
+        "ebay_search_sec": 1.2949,
+        "phash_winner_sec": 0.1911
+      },
+      {
+        "crop_filename": "img1047_pin11.jpg",
+        "ebay_search_sec": 0.8644,
+        "phash_winner_sec": 0.1687
+      },
+      {
+        "crop_filename": "img1047_pin12.jpg",
+        "ebay_search_sec": 0.9284,
+        "phash_winner_sec": 0.2497
+      },
+      {
+        "crop_filename": "img1047_pin13.jpg",
+        "ebay_search_sec": 0.9042,
+        "phash_winner_sec": 0.1675
+      },
+      {
+        "crop_filename": "img1047_pin14.jpg",
+        "ebay_search_sec": 0.8165,
+        "phash_winner_sec": 0.1743
+      },
+      {
+        "crop_filename": "img1048_pin01.jpg",
+        "ebay_search_sec": 0.7899,
+        "phash_winner_sec": 0.1727
+      },
+      {
+        "crop_filename": "img1048_pin02.jpg",
+        "ebay_search_sec": 0.9293,
+        "phash_winner_sec": 0.17
+      },
+      {
+        "crop_filename": "img1048_pin03.jpg",
+        "ebay_search_sec": 0.9106,
+        "phash_winner_sec": 0.2342
+      },
+      {
+        "crop_filename": "img1048_pin04.jpg",
+        "ebay_search_sec": 0.9432,
+        "phash_winner_sec": 0.3471
+      },
+      {
+        "crop_filename": "img1048_pin05.jpg",
+        "ebay_search_sec": 0.8475,
+        "phash_winner_sec": 0.1934
+      },
+      {
+        "crop_filename": "img1048_pin06.jpg",
+        "ebay_search_sec": 0.8739,
+        "phash_winner_sec": 0.0971
+      },
+      {
+        "crop_filename": "img1048_pin07.jpg",
+        "ebay_search_sec": 0.846,
+        "phash_winner_sec": 0.0909
+      },
+      {
+        "crop_filename": "img1048_pin08.jpg",
+        "ebay_search_sec": 0.8707,
+        "phash_winner_sec": 0.1771
+      },
+      {
+        "crop_filename": "img1048_pin09.jpg",
+        "ebay_search_sec": 0.9277,
+        "phash_winner_sec": 0.329
+      },
+      {
+        "crop_filename": "img1048_pin10.jpg",
+        "ebay_search_sec": 0.8798,
+        "phash_winner_sec": 0.3715
+      },
+      {
+        "crop_filename": "img1048_pin11.jpg",
+        "ebay_search_sec": 0.9561,
+        "phash_winner_sec": 0.3335
+      },
+      {
+        "crop_filename": "img1049_pin01.jpg",
+        "ebay_search_sec": 1.0934,
+        "phash_winner_sec": 0.2278
+      },
+      {
+        "crop_filename": "img1049_pin02.jpg",
+        "ebay_search_sec": 0.8442,
+        "phash_winner_sec": 0.3333
+      },
+      {
+        "crop_filename": "img1049_pin03.jpg",
+        "ebay_search_sec": 0.8007,
+        "phash_winner_sec": 0.2611
+      },
+      {
+        "crop_filename": "img1049_pin04.jpg",
+        "ebay_search_sec": 0.9205,
+        "phash_winner_sec": 0.3695
+      },
+      {
+        "crop_filename": "img1050_pin01.jpg",
+        "ebay_search_sec": 0.9378,
+        "phash_winner_sec": 0.345
+      },
+      {
+        "crop_filename": "img1050_pin02.jpg",
+        "ebay_search_sec": 0.8956,
+        "phash_winner_sec": 0.5687
+      },
+      {
+        "crop_filename": "img1050_pin03.jpg",
+        "ebay_search_sec": 0.9551,
+        "phash_winner_sec": 0.4105
+      },
+      {
+        "crop_filename": "img1050_pin04.jpg",
+        "ebay_search_sec": 0.8102,
+        "phash_winner_sec": 0.3296
+      },
+      {
+        "crop_filename": "img1050_pin05.jpg",
+        "ebay_search_sec": 0.7867,
+        "phash_winner_sec": 0.3228
+      },
+      {
+        "crop_filename": "img1051_pin01.jpg",
+        "ebay_search_sec": 0.8859,
+        "phash_winner_sec": 0.2907
+      },
+      {
+        "crop_filename": "img1051_pin02.jpg",
+        "ebay_search_sec": 0.7952,
+        "phash_winner_sec": 0.4093
+      },
+      {
+        "crop_filename": "img1051_pin03.jpg",
+        "ebay_search_sec": 0.8293,
+        "phash_winner_sec": 0.4217
+      },
+      {
+        "crop_filename": "img1051_pin04.jpg",
+        "ebay_search_sec": 0.868,
+        "phash_winner_sec": 0.2627
+      },
+      {
+        "crop_filename": "img1051_pin05.jpg",
+        "ebay_search_sec": 0.8183,
+        "phash_winner_sec": 0.2329
+      },
+      {
+        "crop_filename": "img1052_pin01.jpg",
+        "ebay_search_sec": 0.8805,
+        "phash_winner_sec": 0.2207
+      },
+      {
+        "crop_filename": "img1052_pin02.jpg",
+        "ebay_search_sec": 0.9658,
+        "phash_winner_sec": 0.3484
+      },
+      {
+        "crop_filename": "img1052_pin03.jpg",
+        "ebay_search_sec": 1.0082,
+        "phash_winner_sec": 0.5254
+      },
+      {
+        "crop_filename": "img1052_pin04.jpg",
+        "ebay_search_sec": 0.9426,
+        "phash_winner_sec": 0.2418
+      },
+      {
+        "crop_filename": "img1052_pin05.jpg",
+        "ebay_search_sec": 0.9024,
+        "phash_winner_sec": 0.2422
+      },
+      {
+        "crop_filename": "img1052_pin06.jpg",
+        "ebay_search_sec": 0.9286,
+        "phash_winner_sec": 0.3007
+      },
+      {
+        "crop_filename": "img1052_pin07.jpg",
+        "ebay_search_sec": 0.9827,
+        "phash_winner_sec": 0.3186
+      },
+      {
+        "crop_filename": "img1053_pin01.jpg",
+        "ebay_search_sec": 0.8987,
+        "phash_winner_sec": 0.4318
+      },
+      {
+        "crop_filename": "img1053_pin02.jpg",
+        "ebay_search_sec": 0.8303,
+        "phash_winner_sec": 0.2147
+      },
+      {
+        "crop_filename": "img1053_pin03.jpg",
+        "ebay_search_sec": 0.9693,
+        "phash_winner_sec": 0.3102
+      },
+      {
+        "crop_filename": "img1053_pin04.jpg",
+        "ebay_search_sec": 0.821,
+        "phash_winner_sec": 0.2259
+      },
+      {
+        "crop_filename": "img1053_pin05.jpg",
+        "ebay_search_sec": 0.8944,
+        "phash_winner_sec": 0.1763
+      },
+      {
+        "crop_filename": "img1053_pin06.jpg",
+        "ebay_search_sec": 0.7686,
+        "phash_winner_sec": 0.1704
+      },
+      {
+        "crop_filename": "img1053_pin07.jpg",
+        "ebay_search_sec": 0.9986,
+        "phash_winner_sec": 0.2167
+      },
+      {
+        "crop_filename": "img1053_pin08.jpg",
+        "ebay_search_sec": 0.7635,
+        "phash_winner_sec": 0.091
+      },
+      {
+        "crop_filename": "img1053_pin09.jpg",
+        "ebay_search_sec": 0.8606,
+        "phash_winner_sec": 0.1648
+      },
+      {
+        "crop_filename": "img1054_pin01.jpg",
+        "ebay_search_sec": 0.9842,
+        "phash_winner_sec": 0.1767
+      },
+      {
+        "crop_filename": "img1054_pin02.jpg",
+        "ebay_search_sec": 0.9389,
+        "phash_winner_sec": 0.1787
+      },
+      {
+        "crop_filename": "img1054_pin03.jpg",
+        "ebay_search_sec": 1.0248,
+        "phash_winner_sec": 0.4094
+      },
+      {
+        "crop_filename": "img1055_pin01.jpg",
+        "ebay_search_sec": 0.9099,
+        "phash_winner_sec": 0.1611
+      },
+      {
+        "crop_filename": "img1055_pin02.jpg",
+        "ebay_search_sec": 0.8565,
+        "phash_winner_sec": 0.0734
+      },
+      {
+        "crop_filename": "img1055_pin03.jpg",
+        "ebay_search_sec": 0.8215,
+        "phash_winner_sec": 0.1926
+      },
+      {
+        "crop_filename": "img1055_pin04.jpg",
+        "ebay_search_sec": 0.8817,
+        "phash_winner_sec": 0.1798
+      },
+      {
+        "crop_filename": "img1055_pin05.jpg",
+        "ebay_search_sec": 0.7708,
+        "phash_winner_sec": 0.1709
+      },
+      {
+        "crop_filename": "img1055_pin06.jpg",
+        "ebay_search_sec": 0.7747,
+        "phash_winner_sec": 0.1816
+      },
+      {
+        "crop_filename": "img1055_pin07.jpg",
+        "ebay_search_sec": 0.8411,
+        "phash_winner_sec": 0.2266
+      },
+      {
+        "crop_filename": "img1056_pin01.jpg",
+        "ebay_search_sec": 0.8469,
+        "phash_winner_sec": 0.2322
+      },
+      {
+        "crop_filename": "img1056_pin02.jpg",
+        "ebay_search_sec": 0.7862,
+        "phash_winner_sec": 0.1956
+      },
+      {
+        "crop_filename": "img1057_pin01.jpg",
+        "ebay_search_sec": 27.9123,
+        "phash_winner_sec": 0.1838
+      },
+      {
+        "crop_filename": "img1057_pin02.jpg",
+        "ebay_search_sec": 0.8011,
+        "phash_winner_sec": 0.1814
+      },
+      {
+        "crop_filename": "img1057_pin03.jpg",
+        "ebay_search_sec": 0.9962,
+        "phash_winner_sec": 0.171
+      },
+      {
+        "crop_filename": "img1057_pin04.jpg",
+        "ebay_search_sec": 0.7915,
+        "phash_winner_sec": 0.2214
+      },
+      {
+        "crop_filename": "img1057_pin05.jpg",
+        "ebay_search_sec": 0.844,
+        "phash_winner_sec": 0.1768
+      },
+      {
+        "crop_filename": "img1057_pin06.jpg",
+        "ebay_search_sec": 0.8589,
+        "phash_winner_sec": 0.1762
+      },
+      {
+        "crop_filename": "img1057_pin07.jpg",
+        "ebay_search_sec": 1.0129,
+        "phash_winner_sec": 0.1803
+      },
+      {
+        "crop_filename": "img1057_pin08.jpg",
+        "ebay_search_sec": 0.9787,
+        "phash_winner_sec": 0.2694
+      },
+      {
+        "crop_filename": "img1057_pin09.jpg",
+        "ebay_search_sec": 0.9572,
+        "phash_winner_sec": 0.1833
+      },
+      {
+        "crop_filename": "img1057_pin10.jpg",
+        "ebay_search_sec": 0.9765,
+        "phash_winner_sec": 0.186
+      },
+      {
+        "crop_filename": "img1057_pin11.jpg",
+        "ebay_search_sec": 0.8825,
+        "phash_winner_sec": 0.1946
+      },
+      {
+        "crop_filename": "img1057_pin12.jpg",
+        "ebay_search_sec": 0.7189,
+        "phash_winner_sec": 0.45
+      },
+      {
+        "crop_filename": "img1057_pin13.jpg",
+        "ebay_search_sec": 1.1179,
+        "phash_winner_sec": 0.2229
+      },
+      {
+        "crop_filename": "img1057_pin14.jpg",
+        "ebay_search_sec": 0.9338,
+        "phash_winner_sec": 0.1809
+      },
+      {
+        "crop_filename": "img1057_pin15.jpg",
+        "ebay_search_sec": 0.9488,
+        "phash_winner_sec": 0.077
+      },
+      {
+        "crop_filename": "img1057_pin16.jpg",
+        "ebay_search_sec": 1.0291,
+        "phash_winner_sec": 0.2753
+      },
+      {
+        "crop_filename": "img1057_pin17.jpg",
+        "ebay_search_sec": 0.9247,
+        "phash_winner_sec": 0.2622
+      },
+      {
+        "crop_filename": "img1057_pin18.jpg",
+        "ebay_search_sec": 1.0402,
+        "phash_winner_sec": 0.2263
+      },
+      {
+        "crop_filename": "img1057_pin19.jpg",
+        "ebay_search_sec": 1.0855,
+        "phash_winner_sec": 0.1846
+      },
+      {
+        "crop_filename": "img1057_pin20.jpg",
+        "ebay_search_sec": 0.8698,
+        "phash_winner_sec": 0.1831
+      },
+      {
+        "crop_filename": "img1057_pin21.jpg",
+        "ebay_search_sec": 0.8936,
+        "phash_winner_sec": 0.1594
+      },
+      {
+        "crop_filename": "img1057_pin22.jpg",
+        "ebay_search_sec": 0.9201,
+        "phash_winner_sec": 0.2285
+      },
+      {
+        "crop_filename": "img1057_pin23.jpg",
+        "ebay_search_sec": 0.8672,
+        "phash_winner_sec": 0.1678
+      },
+      {
+        "crop_filename": "img1057_pin24.jpg",
+        "ebay_search_sec": 0.9127,
+        "phash_winner_sec": 0.1743
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "predictions": [
+    {
+      "x": 448.25,
+      "y": 1027.272933959961,
+      "width": 706.081298828125,
+      "height": 1034.8271789550781,
+      "confidence": 0.9447912573814392,
+      "class": "pin"
+    },
+    {
+      "x": 2125.6854858398438,
+      "y": 861.8056488037109,
+      "width": 699.9527587890625,
+      "height": 1123.2514953613281,
+      "confidence": 0.9325762391090393,
+      "class": "pin"
+    },
+    {
+      "x": 1509.341796875,
+      "y": 976.4946136474609,
+      "width": 682.00537109375,
+      "height": 1024.3213195800781,
+      "confidence": 0.9038048982620239,
+      "class": "pin"
+    },
+    {
+      "x": 1017.3173828125,
+      "y": 1006.2612152099609,
+      "width": 694.699951171875,
+      "height": 1028.6987609863281,
+      "confidence": 0.8594279289245605,
+      "class": "pin"
+    },
+    {
+      "x": 3032.69140625,
+      "y": 826.7861175537109,
+      "width": 608.46435546875,
+      "height": 1110.9946594238281,
+      "confidence": 0.7403621077537537,
+      "class": "pin"
+    },
+    {
+      "x": 2624.7138671875,
+      "y": 944.9770355224609,
+      "width": 675.876953125,
+      "height": 1117.1230773925781,
+      "confidence": 0.5781505107879639,
+      "class": "pin"
+    },
+    {
+      "x": 3072.9638671875,
+      "y": 1085.05517578125,
+      "width": 407.32080078125,
+      "height": 529.232666015625,
+      "confidence": 0.2581389248371124,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 3586,
+    "height": 1767
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 9,
+        "deduped_prediction_count": 9,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 9,
+        "deduped_prediction_count": 7,
+        "removed_count": 2
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 9,
+      "deduped_prediction_count": 7,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 2,
+      "removed_count_total": 2
+    }
+  }
+}

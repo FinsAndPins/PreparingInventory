@@ -1,0 +1,60 @@
+{
+  "predictions": [
+    {
+      "x": 826.5277709960938,
+      "y": 2283.6824340820312,
+      "width": 1581.6663818359375,
+      "height": 1426.1966552734375,
+      "confidence": 0.9693241715431213,
+      "class": "pin"
+    },
+    {
+      "x": 2411.3670043945312,
+      "y": 2263.0589599609375,
+      "width": 1569.7684326171875,
+      "height": 1356.393798828125,
+      "confidence": 0.95743727684021,
+      "class": "pin"
+    },
+    {
+      "x": 1637.1912841796875,
+      "y": 900.3192520141602,
+      "width": 1531.694091796875,
+      "height": 1432.5424041748047,
+      "confidence": 0.9505947232246399,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 3249,
+    "height": 3024
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 3,
+        "deduped_prediction_count": 3,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 3,
+        "deduped_prediction_count": 3,
+        "removed_count": 0
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 3,
+      "deduped_prediction_count": 3,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 0,
+      "removed_count_total": 0
+    }
+  }
+}

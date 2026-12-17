@@ -1,0 +1,156 @@
+{
+  "predictions": [
+    {
+      "x": 1246.62451171875,
+      "y": 1779.0574340820312,
+      "width": 438.3427734375,
+      "height": 535.0155029296875,
+      "confidence": 0.9406808614730835,
+      "class": "pin"
+    },
+    {
+      "x": 2514.18896484375,
+      "y": 1876.7771606445312,
+      "width": 382.15380859375,
+      "height": 544.0897216796875,
+      "confidence": 0.9261703491210938,
+      "class": "pin"
+    },
+    {
+      "x": 1633.3154296875,
+      "y": 1875.3811645507812,
+      "width": 384.94580078125,
+      "height": 536.4114990234375,
+      "confidence": 0.9174507260322571,
+      "class": "pin"
+    },
+    {
+      "x": 1461.6079711914062,
+      "y": 543.600887298584,
+      "width": 1374.3582763671875,
+      "height": 885.0615310668945,
+      "confidence": 0.917302668094635,
+      "class": "pin"
+    },
+    {
+      "x": 1246.6245422363281,
+      "y": 1252.7669372558594,
+      "width": 469.40374755859375,
+      "height": 489.29669189453125,
+      "confidence": 0.9119669198989868,
+      "class": "pin"
+    },
+    {
+      "x": 822.939697265625,
+      "y": 1233.2229614257812,
+      "width": 392.27490234375,
+      "height": 525.9415283203125,
+      "confidence": 0.9105454087257385,
+      "class": "pin"
+    },
+    {
+      "x": 873.8935546875,
+      "y": 1823.7293090820312,
+      "width": 381.10693359375,
+      "height": 474.9876708984375,
+      "confidence": 0.907312273979187,
+      "class": "pin"
+    },
+    {
+      "x": 457.88671875,
+      "y": 1819.5413208007812,
+      "width": 497.672607421875,
+      "height": 568.1702880859375,
+      "confidence": 0.898944079875946,
+      "class": "pin"
+    },
+    {
+      "x": 2110.7461547851562,
+      "y": 1873.9852294921875,
+      "width": 406.9329833984375,
+      "height": 511.981689453125,
+      "confidence": 0.8325091600418091,
+      "class": "pin"
+    },
+    {
+      "x": 424.3828125,
+      "y": 1234.6189880371094,
+      "width": 420.892822265625,
+      "height": 545.1365356445312,
+      "confidence": 0.7923036217689514,
+      "class": "pin"
+    },
+    {
+      "x": 2010.2344360351562,
+      "y": 1280.686767578125,
+      "width": 415.3089599609375,
+      "height": 437.99365234375,
+      "confidence": 0.7789857983589172,
+      "class": "pin"
+    },
+    {
+      "x": 2430.42919921875,
+      "y": 1280.6868896484375,
+      "width": 426.1279296875,
+      "height": 457.88671875,
+      "confidence": 0.7549149990081787,
+      "class": "pin"
+    },
+    {
+      "x": 1619.35546875,
+      "y": 1266.7268676757812,
+      "width": 342.3681640625,
+      "height": 425.4298095703125,
+      "confidence": 0.7409248948097229,
+      "class": "pin"
+    },
+    {
+      "x": 1502.0918579101562,
+      "y": 582.6887817382812,
+      "width": 442.8797607421875,
+      "height": 521.404541015625,
+      "confidence": 0.5680564045906067,
+      "class": "pin"
+    },
+    {
+      "x": 2078.63818359375,
+      "y": 1596.1819458007812,
+      "width": 1257.79248046875,
+      "height": 1104.2327880859375,
+      "confidence": 0.3678377866744995,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 2859,
+    "height": 2424
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 15,
+        "deduped_prediction_count": 15,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 15,
+        "deduped_prediction_count": 15,
+        "removed_count": 0
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 15,
+      "deduped_prediction_count": 15,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 0,
+      "removed_count_total": 0
+    }
+  }
+}

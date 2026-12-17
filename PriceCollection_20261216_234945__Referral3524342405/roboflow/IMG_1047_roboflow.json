@@ -1,0 +1,148 @@
+{
+  "predictions": [
+    {
+      "x": 414.544921875,
+      "y": 2147.2594604492188,
+      "width": 762.64453125,
+      "height": 945.0001220703125,
+      "confidence": 0.9710193276405334,
+      "class": "pin"
+    },
+    {
+      "x": 1069.76953125,
+      "y": 2376.5261840820312,
+      "width": 551.49609375,
+      "height": 778.9476318359375,
+      "confidence": 0.9628131985664368,
+      "class": "pin"
+    },
+    {
+      "x": 2648.953125,
+      "y": 2195.9860229492188,
+      "width": 469.177734375,
+      "height": 761.9063720703125,
+      "confidence": 0.9596109390258789,
+      "class": "pin"
+    },
+    {
+      "x": 2053.8984375,
+      "y": 1984.8375854492188,
+      "width": 455.150390625,
+      "height": 728.6837158203125,
+      "confidence": 0.9588471055030823,
+      "class": "pin"
+    },
+    {
+      "x": 2281.2891235351562,
+      "y": 635.2593994140625,
+      "width": 616.8338623046875,
+      "height": 710.2265625,
+      "confidence": 0.9586926698684692,
+      "class": "pin"
+    },
+    {
+      "x": 2071.6171875,
+      "y": 1287.1617431640625,
+      "width": 970.1015625,
+      "height": 685.125,
+      "confidence": 0.9571978449821472,
+      "class": "pin"
+    },
+    {
+      "x": 899.2265625,
+      "y": 657.4078369140625,
+      "width": 503.138671875,
+      "height": 666.298828125,
+      "confidence": 0.9559813141822815,
+      "class": "pin"
+    },
+    {
+      "x": 490.21875,
+      "y": 808.7554931640625,
+      "width": 650.056640625,
+      "height": 718.34765625,
+      "confidence": 0.9534487724304199,
+      "class": "pin"
+    },
+    {
+      "x": 1547.4375,
+      "y": 2346.5953979492188,
+      "width": 478.775390625,
+      "height": 736.4356689453125,
+      "confidence": 0.9529258608818054,
+      "class": "pin"
+    },
+    {
+      "x": 2712.4453125,
+      "y": 917.2828369140625,
+      "width": 565.892578125,
+      "height": 700.259765625,
+      "confidence": 0.949669361114502,
+      "class": "pin"
+    },
+    {
+      "x": 1596.1641235351562,
+      "y": 550.3570404052734,
+      "width": 860.0977783203125,
+      "height": 585.8262023925781,
+      "confidence": 0.9433475732803345,
+      "class": "pin"
+    },
+    {
+      "x": 1078.62890625,
+      "y": 1407.5015869140625,
+      "width": 968.625,
+      "height": 612.404296875,
+      "confidence": 0.9153559803962708,
+      "class": "pin"
+    },
+    {
+      "x": 1421.9296875,
+      "y": 1776.64208984375,
+      "width": 335.91796875,
+      "height": 334.6259765625,
+      "confidence": 0.788257360458374,
+      "class": "pin"
+    },
+    {
+      "x": 959.765625,
+      "y": 1779.5952758789062,
+      "width": 589.517578125,
+      "height": 366.0028076171875,
+      "confidence": 0.6803479194641113,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 3024,
+    "height": 2766
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 15,
+        "deduped_prediction_count": 15,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 15,
+        "deduped_prediction_count": 14,
+        "removed_count": 1
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 15,
+      "deduped_prediction_count": 14,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 1,
+      "removed_count_total": 1
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "predictions": [
+    {
+      "x": 1764.8027954101562,
+      "y": 2642.52734375,
+      "width": 572.1297607421875,
+      "height": 919.48046875,
+      "confidence": 0.9670388102531433,
+      "class": "pin"
+    },
+    {
+      "x": 394.98052978515625,
+      "y": 1729.3125,
+      "width": 547.0673828125,
+      "height": 885.01953125,
+      "confidence": 0.9669764637947083,
+      "class": "pin"
+    },
+    {
+      "x": 572.7676467895508,
+      "y": 693.91796875,
+      "width": 724.0712738037109,
+      "height": 890.501953125,
+      "confidence": 0.966092050075531,
+      "class": "pin"
+    },
+    {
+      "x": 1761.6700439453125,
+      "y": 1633.76171875,
+      "width": 512.21484375,
+      "height": 836.4609375,
+      "confidence": 0.9645224213600159,
+      "class": "pin"
+    },
+    {
+      "x": 2298.9473266601562,
+      "y": 1696.41796875,
+      "width": 614.4227294921875,
+      "height": 858.390625,
+      "confidence": 0.9628831148147583,
+      "class": "pin"
+    },
+    {
+      "x": 541.8310852050781,
+      "y": 2584.5703125,
+      "width": 562.3397827148438,
+      "height": 925.74609375,
+      "confidence": 0.961243748664856,
+      "class": "pin"
+    },
+    {
+      "x": 1181.3164978027344,
+      "y": 2579.87109375,
+      "width": 568.6055297851562,
+      "height": 926.529296875,
+      "confidence": 0.9604353904724121,
+      "class": "pin"
+    },
+    {
+      "x": 2352.205078125,
+      "y": 2579.87109375,
+      "width": 567.822265625,
+      "height": 902.25,
+      "confidence": 0.9601374864578247,
+      "class": "pin"
+    },
+    {
+      "x": 1193.8477478027344,
+      "y": 1622.796875,
+      "width": 608.1572875976562,
+      "height": 842.7265625,
+      "confidence": 0.9580694437026978,
+      "class": "pin"
+    },
+    {
+      "x": 1254.1543884277344,
+      "y": 698.2255859375,
+      "width": 509.86529541015625,
+      "height": 790.6435546875,
+      "confidence": 0.9575167298316956,
+      "class": "pin"
+    },
+    {
+      "x": 1985.6661376953125,
+      "y": 606.19921875,
+      "width": 545.892333984375,
+      "height": 802.783203125,
+      "confidence": 0.95413738489151,
+      "class": "pin"
+    }
+  ],
+  "image": {
+    "width": 2810,
+    "height": 3208
+  },
+  "_pin_tools_meta": {
+    "pin_dedupe": {
+      "rule_id": "pin_dedupe_nms_v2",
+      "pass1": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.85,
+        "raw_prediction_count": 11,
+        "deduped_prediction_count": 11,
+        "removed_count": 0
+      },
+      "pass2": {
+        "rule_id": "pin_dedupe_nms_v1",
+        "method": "greedy_iou_nms_keep_highest_confidence",
+        "iou_threshold": 0.42,
+        "raw_prediction_count": 11,
+        "deduped_prediction_count": 11,
+        "removed_count": 0
+      },
+      "iou_primary": 0.85,
+      "iou_secondary": 0.42,
+      "raw_prediction_count": 11,
+      "deduped_prediction_count": 11,
+      "removed_count_pass1": 0,
+      "removed_count_pass2": 0,
+      "removed_count_total": 0
+    }
+  }
+}
